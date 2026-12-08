@@ -1,89 +1,89 @@
 {
   "digital_energy_twin_application_release": {
     "repository": "csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_MonoRepo",
-    "tag": "v1.8.8",
+    "tag": "v1.8.9",
     "manifest": {
       "schema": 2,
-      "appVersion": "1.8.8",
-      "previousVersion": "1.8.7",
-      "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-      "runId": "46661275955",
+      "appVersion": "1.8.9",
+      "previousVersion": "1.8.8",
+      "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+      "runId": "48066716035",
       "frontend": {
         "image": "ghcr.io/csi-foxbyte/regensburg-web-frontend",
-        "fingerprint": "sha256:db7eec899e622609a9867ac00215ad768fbe34e61cbd051800e3d09d4c6d7b4a",
-        "digest": "sha256:a89f2a023bd0ad86d5533db3dbc224c5ec83f7f4aba132d845e728d874e8d3d9",
-        "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-        "build": "46661275955-1",
+        "fingerprint": "sha256:fdd9f06c4c31b57a4924fc13629a13a3b7f76719dbe95b9bf54ad75e0dbf9853",
+        "digest": "sha256:dfefc4cd6baa0ba344581e9d92271b7a7c5a205dbd7b57eaf1063117ec5ce2e4",
+        "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+        "build": "48066716035-1",
         "platform": "linux/amd64",
         "baseImage": "node:24.22.2-bookworm-slim@sha256:01d566e8d94d8c619591d78652babfccd3c6992a3dffa9ed5ab39e11cf6c70e9",
-        "runtimeBaseImage": "ghcr.io/nginx/nginx-unprivileged:1.30.8-alpine@sha256:00dd7b9d89a7683b2681184cbaa9535aa98d93d3a138ddd9ad323a16f000e35c",
+        "runtimeBaseImage": "ghcr.io/nginx/nginx-unprivileged:1.30.8-alpine@sha256:6d0c064fead7c19190cfaefb10a39281936be40cf2420da36596c74b4ebd82fd",
         "sbom": {
           "path": "/usr/share/regensburg/SBOM.cdx.json",
-          "sha256": "sha256:d86f32eaaf8a8377b03831b69c3e0de0f5f60b56dd8cda6a80557047538f808b",
-          "version": "build-46661275955-1",
-          "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "sha256": "sha256:92498554a039b8847b3c703a074235e0e370529daf96b2bbda00f89c379498ac",
+          "version": "build-48066716035-1",
+          "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         }
       },
       "adminfrontend": {
         "image": "ghcr.io/csi-foxbyte/regensburg-web-adminfrontend",
-        "fingerprint": "sha256:c2497b5694e5b695471e9077364344f760596854d9bbe70e70c678e16eeecd29",
-        "digest": "sha256:d3b46a83f482f7e1ee0d528da3d986e11b0c292ad80ac577da8d65bb9288edba",
-        "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-        "build": "46661275955-1",
+        "fingerprint": "sha256:e38cfe5fde5961e3c4c9e6b6ea237d9d9549495e4f0c4dc74a8701fa2017dec3",
+        "digest": "sha256:cd4be81e20c5e4900289069cd8031e8e802847df5c292a8fe7a37a0d58c4659d",
+        "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+        "build": "48066716035-1",
         "platform": "linux/amd64",
         "baseImage": "node:24.22.2-bookworm-slim@sha256:01d566e8d94d8c619591d78652babfccd3c6992a3dffa9ed5ab39e11cf6c70e9",
-        "runtimeBaseImage": "ghcr.io/nginx/nginx-unprivileged:1.30.8-alpine@sha256:00dd7b9d89a7683b2681184cbaa9535aa98d93d3a138ddd9ad323a16f000e35c",
+        "runtimeBaseImage": "ghcr.io/nginx/nginx-unprivileged:1.30.8-alpine@sha256:6d0c064fead7c19190cfaefb10a39281936be40cf2420da36596c74b4ebd82fd",
         "sbom": {
           "path": "/usr/share/regensburg/SBOM.cdx.json",
-          "sha256": "sha256:6412dc5d674d42111faed737de14f3c410d68e3babc6ca82ab461d3c2f6183d4",
-          "version": "build-46661275955-1",
-          "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "sha256": "sha256:6fdc4d9d0706f00db94ee45a2188f0e0a43f3c02d8405c751eb0638ce9fe39dc",
+          "version": "build-48066716035-1",
+          "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         }
       },
       "backend": {
         "image": "ghcr.io/csi-foxbyte/regensburg-web-backend",
-        "fingerprint": "sha256:45294f8c4f3b70cae2be03afc50ccff0e9bc328d5abd1dc254b0a0c96799ec49",
-        "digest": "sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8",
-        "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-        "build": "46661275955-1",
+        "fingerprint": "sha256:0742358525663934bba5e227872d86802ad75bfcd2a1cf0d67d2affe5b6c4b92",
+        "digest": "sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a",
+        "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+        "build": "48066716035-1",
         "platform": "linux/amd64",
         "baseImage": "node:24.22.2-alpine3.24@sha256:a34ab6d7f6f4813f4d0c5469d74685604b962fbdbf5793a7bc7b4998ecb867c8",
         "runtimeBaseImage": "alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf",
         "sbom": {
           "path": "/usr/share/regensburg/SBOM.cdx.json",
-          "sha256": "sha256:8652006f328cb6480731ad42c01b128543d05dbc2f9e41877d657702537ca4c6",
-          "version": "build-46661275955-1",
-          "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "sha256": "sha256:18cf8af9c13363c4e7046826ddaaf149d68b1ba035fe64d7da4d1fc1aca8b404",
+          "version": "build-48066716035-1",
+          "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         }
       },
       "sboms": {
         "schema": 1,
-        "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
+        "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
         "images": {
           "frontend": {
-            "digest": "sha256:a89f2a023bd0ad86d5533db3dbc224c5ec83f7f4aba132d845e728d874e8d3d9",
-            "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-            "build": "46661275955-1"
+            "digest": "sha256:dfefc4cd6baa0ba344581e9d92271b7a7c5a205dbd7b57eaf1063117ec5ce2e4",
+            "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+            "build": "48066716035-1"
           },
           "adminfrontend": {
-            "digest": "sha256:d3b46a83f482f7e1ee0d528da3d986e11b0c292ad80ac577da8d65bb9288edba",
-            "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-            "build": "46661275955-1"
+            "digest": "sha256:cd4be81e20c5e4900289069cd8031e8e802847df5c292a8fe7a37a0d58c4659d",
+            "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+            "build": "48066716035-1"
           },
           "backend": {
-            "digest": "sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8",
-            "sourceCommit": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5",
-            "build": "46661275955-1"
+            "digest": "sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a",
+            "sourceCommit": "835d9538e3c4b16057ee40db629e066d2d1338ae",
+            "build": "48066716035-1"
           }
         },
         "files": {
-          "source.cdx.json": "sha256:c9170d27a48cb2281e9c8d86d9b9ef7465542b4b0ad80b8bfb72296eb2ca4061",
-          "frontend.cdx.json": "sha256:0a7d2dde45026c4bc25b7d2b220cf1f5727b2b0f9c11c04012bedb1775966c93",
-          "frontend-runtime.cdx.json": "sha256:2695ecd042a910d48823e23bcc4fd3af438a5b786d6caf2dabff96f7e425977b",
-          "adminfrontend.cdx.json": "sha256:49508fac1674f47a644a5aff6a5c314f6a5e0c892ae2b2ead8040ba4daabff3a",
-          "adminfrontend-runtime.cdx.json": "sha256:32c377701c36de396aa0e27d91bcba0f2d57cef88e829090f51756a224c1a253",
-          "backend.cdx.json": "sha256:5998573e66bfddc2579987a2b14f8000a00d178bda68698024a770987d17c1cb",
-          "backend-runtime.cdx.json": "sha256:1ebe97514429acfabb922e6c450e8bd1197d07624431486447f61d7a589bd010"
+          "source.cdx.json": "sha256:b765ebd3916ae3cc8b7fcaa66c00a5187bd7bfdaf7fd0c339521df189f95f1cd",
+          "frontend.cdx.json": "sha256:1407735898cb5d23d32529d6526fc3a90cab5238aecb273423f55ffb69039474",
+          "frontend-runtime.cdx.json": "sha256:ee39752b31571cde21d81a3bd60765fad3e10fcf2f7798700fa64e613e6f338f",
+          "adminfrontend.cdx.json": "sha256:ecff6288a2cba5d73de49be7df27513f2eea667e8986bf9f27dc0f24832a9470",
+          "adminfrontend-runtime.cdx.json": "sha256:ab6f137f6512f184e5d71afd20d816c04701df4153c6d7796e702904030503a8",
+          "backend.cdx.json": "sha256:5ede4329c55f0a8783b869094d3ed2321f34845ee25032b6edf0a6e98490de27",
+          "backend-runtime.cdx.json": "sha256:a9ce6e58e0ff0dd16f5c3359b55dc1939aaa92b61c874a5134de2314178ad05e"
         }
       }
     }

@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:0aaf2c1e-54e4-5ffd-9dbc-7abba956986c",
+  "serialNumber": "urn:uuid:7ef0b86a-dbe8-5f8d-baeb-9b28ff5eb1e0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-02T09:47:28.200284Z",
+    "timestamp": "2026-12-08T13:30:13.982013Z",
     "tools": {
       "components": [
         {
@@ -17,9 +17,9 @@
     },
     "component": {
       "type": "application",
-      "bom-ref": "pkg:generic/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon@1.8.8",
+      "bom-ref": "pkg:generic/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon@1.8.9",
       "name": "Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon",
-      "version": "1.8.8",
+      "version": "1.8.9",
       "description": "Civitas Core addon that deploys and integrates the Regensburg digital energy twin application.",
       "licenses": [
         {
@@ -28,7 +28,7 @@
           }
         }
       ],
-      "purl": "pkg:generic/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon@1.8.8",
+      "purl": "pkg:generic/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon@1.8.9",
       "properties": [
         {
           "name": "sbom:repository",
@@ -52,7 +52,7 @@
         },
         {
           "name": "vcs:commit",
-          "value": "48a600aa85ed7b2d4ccb10b50202ba4c0c8eeb91"
+          "value": "b891dd12d8a271725695c7b54659b279285396be"
         },
         {
           "name": "sbom:source-state",
@@ -78,9 +78,9 @@
   "components": [
     {
       "type": "container",
-      "bom-ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-adminfrontend@sha256:d3b46a83f482f7e1ee0d528da3d986e11b0c292ad80ac577da8d65bb9288edba",
+      "bom-ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-adminfrontend@sha256:cd4be81e20c5e4900289069cd8031e8e802847df5c292a8fe7a37a0d58c4659d",
       "name": "ghcr.io/csi-foxbyte/regensburg-web-adminfrontend",
-      "version": "1.8.8",
+      "version": "1.8.9",
       "scope": "required",
       "licenses": [
         {
@@ -112,15 +112,15 @@
         },
         {
           "name": "regensburg:image-digest",
-          "value": "sha256:d3b46a83f482f7e1ee0d528da3d986e11b0c292ad80ac577da8d65bb9288edba"
+          "value": "sha256:cd4be81e20c5e4900289069cd8031e8e802847df5c292a8fe7a37a0d58c4659d"
         },
         {
           "name": "regensburg:build",
-          "value": "46661275955-1"
+          "value": "48066716035-1"
         },
         {
           "name": "regensburg:release-source",
-          "value": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "value": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         },
         {
           "name": "sbom:child-bom-path",
@@ -128,7 +128,7 @@
         },
         {
           "name": "sbom:child-bom-link",
-          "value": "urn:cdx:a62283c5-1d87-5976-b010-e2446831d457/1"
+          "value": "urn:cdx:6968754e-ad9b-505f-b7f7-fdc5a5b90797/1"
         },
         {
           "name": "sbom:release-repository",
@@ -138,31 +138,31 @@
       "externalReferences": [
         {
           "type": "bom",
-          "url": "urn:cdx:a62283c5-1d87-5976-b010-e2446831d457/1",
+          "url": "urn:cdx:6968754e-ad9b-505f-b7f7-fdc5a5b90797/1",
           "comment": "CycloneDX BOM-Link for the verified child SBOM bundled at sboms/admin.cdx.json.",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "49508fac1674f47a644a5aff6a5c314f6a5e0c892ae2b2ead8040ba4daabff3a"
+              "content": "ecff6288a2cba5d73de49be7df27513f2eea667e8986bf9f27dc0f24832a9470"
             },
             {
               "alg": "SHA-512",
-              "content": "5d22e488b3ad8231af769bb0e1e12172aaad6d21e90be70009ade69db3e86b736bbce99bc666f4f2fe7eebd7f5679e80d151d4640dee7049420000649b973957"
+              "content": "88937b6984d84f2b4800e9bb8570a722802ab537a425d95f3f4620f279b4fea04450a11b02bddcb620ced1aa3348231e155052408e165de62f24e8186bad7a7c"
             }
           ]
         },
         {
           "type": "bom",
-          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.8/sboms/admin.cdx.json",
+          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.9/sboms/admin.cdx.json",
           "comment": "Release-pinned download location for the bundled child SBOM.",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "49508fac1674f47a644a5aff6a5c314f6a5e0c892ae2b2ead8040ba4daabff3a"
+              "content": "ecff6288a2cba5d73de49be7df27513f2eea667e8986bf9f27dc0f24832a9470"
             },
             {
               "alg": "SHA-512",
-              "content": "5d22e488b3ad8231af769bb0e1e12172aaad6d21e90be70009ade69db3e86b736bbce99bc666f4f2fe7eebd7f5679e80d151d4640dee7049420000649b973957"
+              "content": "88937b6984d84f2b4800e9bb8570a722802ab537a425d95f3f4620f279b4fea04450a11b02bddcb620ced1aa3348231e155052408e165de62f24e8186bad7a7c"
             }
           ]
         }
@@ -170,9 +170,9 @@
     },
     {
       "type": "container",
-      "bom-ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-frontend@sha256:a89f2a023bd0ad86d5533db3dbc224c5ec83f7f4aba132d845e728d874e8d3d9",
+      "bom-ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-frontend@sha256:dfefc4cd6baa0ba344581e9d92271b7a7c5a205dbd7b57eaf1063117ec5ce2e4",
       "name": "ghcr.io/csi-foxbyte/regensburg-web-frontend",
-      "version": "1.8.8",
+      "version": "1.8.9",
       "scope": "required",
       "licenses": [
         {
@@ -204,15 +204,15 @@
         },
         {
           "name": "regensburg:image-digest",
-          "value": "sha256:a89f2a023bd0ad86d5533db3dbc224c5ec83f7f4aba132d845e728d874e8d3d9"
+          "value": "sha256:dfefc4cd6baa0ba344581e9d92271b7a7c5a205dbd7b57eaf1063117ec5ce2e4"
         },
         {
           "name": "regensburg:build",
-          "value": "46661275955-1"
+          "value": "48066716035-1"
         },
         {
           "name": "regensburg:release-source",
-          "value": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "value": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         },
         {
           "name": "sbom:child-bom-path",
@@ -220,7 +220,7 @@
         },
         {
           "name": "sbom:child-bom-link",
-          "value": "urn:cdx:7b6a43c5-65f6-5e62-af17-7629024b19f3/1"
+          "value": "urn:cdx:48b6b23b-9433-5abd-8c4b-a405d23ff447/1"
         },
         {
           "name": "sbom:release-repository",
@@ -230,31 +230,31 @@
       "externalReferences": [
         {
           "type": "bom",
-          "url": "urn:cdx:7b6a43c5-65f6-5e62-af17-7629024b19f3/1",
+          "url": "urn:cdx:48b6b23b-9433-5abd-8c4b-a405d23ff447/1",
           "comment": "CycloneDX BOM-Link for the verified child SBOM bundled at sboms/public.cdx.json.",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "0a7d2dde45026c4bc25b7d2b220cf1f5727b2b0f9c11c04012bedb1775966c93"
+              "content": "1407735898cb5d23d32529d6526fc3a90cab5238aecb273423f55ffb69039474"
             },
             {
               "alg": "SHA-512",
-              "content": "8ec6b7a6b4fb4094bc273a3c64fc4addb861d778ae5f8f3fba4034cec386dfa692cd9711723cc1e15053a4cb96af44fd50911a71ae749c75890fb2f33d5c5469"
+              "content": "b0272107dd721ed6199a766cd8fc50b0e9b90f39a922309f285e928065b5fbf8206ca523d2ec0f68bb2691090c1aae2a86762246b9c014635fb7512504ba3cda"
             }
           ]
         },
         {
           "type": "bom",
-          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.8/sboms/public.cdx.json",
+          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.9/sboms/public.cdx.json",
           "comment": "Release-pinned download location for the bundled child SBOM.",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "0a7d2dde45026c4bc25b7d2b220cf1f5727b2b0f9c11c04012bedb1775966c93"
+              "content": "1407735898cb5d23d32529d6526fc3a90cab5238aecb273423f55ffb69039474"
             },
             {
               "alg": "SHA-512",
-              "content": "8ec6b7a6b4fb4094bc273a3c64fc4addb861d778ae5f8f3fba4034cec386dfa692cd9711723cc1e15053a4cb96af44fd50911a71ae749c75890fb2f33d5c5469"
+              "content": "b0272107dd721ed6199a766cd8fc50b0e9b90f39a922309f285e928065b5fbf8206ca523d2ec0f68bb2691090c1aae2a86762246b9c014635fb7512504ba3cda"
             }
           ]
         }
@@ -262,9 +262,9 @@
     },
     {
       "type": "container",
-      "bom-ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-backend@sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8",
+      "bom-ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-backend@sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a",
       "name": "ghcr.io/csi-foxbyte/regensburg-web-backend",
-      "version": "1.8.8",
+      "version": "1.8.9",
       "scope": "required",
       "licenses": [
         {
@@ -296,15 +296,15 @@
         },
         {
           "name": "regensburg:image-digest",
-          "value": "sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8"
+          "value": "sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a"
         },
         {
           "name": "regensburg:build",
-          "value": "46661275955-1"
+          "value": "48066716035-1"
         },
         {
           "name": "regensburg:release-source",
-          "value": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "value": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         },
         {
           "name": "sbom:child-bom-path",
@@ -312,7 +312,7 @@
         },
         {
           "name": "sbom:child-bom-link",
-          "value": "urn:cdx:6f9dd2a6-cd99-5b5f-8093-4c4480977ceb/1"
+          "value": "urn:cdx:bf1f8ed2-6ecc-5e54-8c7a-1ed81c010a2c/1"
         },
         {
           "name": "sbom:release-repository",
@@ -322,31 +322,31 @@
       "externalReferences": [
         {
           "type": "bom",
-          "url": "urn:cdx:6f9dd2a6-cd99-5b5f-8093-4c4480977ceb/1",
+          "url": "urn:cdx:bf1f8ed2-6ecc-5e54-8c7a-1ed81c010a2c/1",
           "comment": "CycloneDX BOM-Link for the verified child SBOM bundled at sboms/backend.cdx.json.",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "5998573e66bfddc2579987a2b14f8000a00d178bda68698024a770987d17c1cb"
+              "content": "5ede4329c55f0a8783b869094d3ed2321f34845ee25032b6edf0a6e98490de27"
             },
             {
               "alg": "SHA-512",
-              "content": "2663d7e666cd295b58d17c9b2e0e150f2d123ab03e1627f52cd1af41751f45d171426792450095557f8334a86b69147ef8dfccaa7014020e5c0370e61712b15b"
+              "content": "5e1b23d7b88bdb4239cee072b8396a70e40f0f60270ffdb1672045a938807ebe2f98670c36a4c29d3204e0c1c2fe630dd5ab18f5d6eb02cee0e9d2044f92a045"
             }
           ]
         },
         {
           "type": "bom",
-          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.8/sboms/backend.cdx.json",
+          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.9/sboms/backend.cdx.json",
           "comment": "Release-pinned download location for the bundled child SBOM.",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "5998573e66bfddc2579987a2b14f8000a00d178bda68698024a770987d17c1cb"
+              "content": "5ede4329c55f0a8783b869094d3ed2321f34845ee25032b6edf0a6e98490de27"
             },
             {
               "alg": "SHA-512",
-              "content": "2663d7e666cd295b58d17c9b2e0e150f2d123ab03e1627f52cd1af41751f45d171426792450095557f8334a86b69147ef8dfccaa7014020e5c0370e61712b15b"
+              "content": "5e1b23d7b88bdb4239cee072b8396a70e40f0f60270ffdb1672045a938807ebe2f98670c36a4c29d3204e0c1c2fe630dd5ab18f5d6eb02cee0e9d2044f92a045"
             }
           ]
         }
@@ -429,7 +429,7 @@
         },
         {
           "type": "bom",
-          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.8/sboms/matomo.cdx.json",
+          "url": "https://raw.githubusercontent.com/csi-FOXBYTE/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon/v1.8.9/sboms/matomo.cdx.json",
           "comment": "Release-pinned download location for the bundled child SBOM.",
           "hashes": [
             {
@@ -915,7 +915,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:generic/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon@1.8.8",
+      "ref": "pkg:generic/Regensburg_DigitalerEnergieZwilling_digital-energy-twin_addon@1.8.9",
       "dependsOn": [
         "component:apache-apisix@not-pinned",
         "component:cert-manager@not-pinned",
@@ -927,9 +927,9 @@
         "component:postgresql@not-pinned",
         "component:traefik@not-pinned",
         "oci:docker.io/library/mariadb@sha256:c4124d1afa875e47f2892edf26b482fa54f796e2f342d3717a04ca091a22a9bd",
-        "oci:ghcr.io/csi-foxbyte/regensburg-web-adminfrontend@sha256:d3b46a83f482f7e1ee0d528da3d986e11b0c292ad80ac577da8d65bb9288edba",
-        "oci:ghcr.io/csi-foxbyte/regensburg-web-backend@sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8",
-        "oci:ghcr.io/csi-foxbyte/regensburg-web-frontend@sha256:a89f2a023bd0ad86d5533db3dbc224c5ec83f7f4aba132d845e728d874e8d3d9",
+        "oci:ghcr.io/csi-foxbyte/regensburg-web-adminfrontend@sha256:cd4be81e20c5e4900289069cd8031e8e802847df5c292a8fe7a37a0d58c4659d",
+        "oci:ghcr.io/csi-foxbyte/regensburg-web-backend@sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a",
+        "oci:ghcr.io/csi-foxbyte/regensburg-web-frontend@sha256:dfefc4cd6baa0ba344581e9d92271b7a7c5a205dbd7b57eaf1063117ec5ce2e4",
         "oci:ghcr.io/csi-foxbyte/regensburg-web-matomo@sha256:25b7d24a098e4e1d9f7f3b050cc955ad394958a61f3fec0460ab2c4831456fd9",
         "pkg:ansible/kubernetes.core@not-pinned",
         "pkg:pypi/ansible-core@not-pinned",
@@ -937,21 +937,21 @@
       ]
     },
     {
-      "ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-adminfrontend@sha256:d3b46a83f482f7e1ee0d528da3d986e11b0c292ad80ac577da8d65bb9288edba",
+      "ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-adminfrontend@sha256:cd4be81e20c5e4900289069cd8031e8e802847df5c292a8fe7a37a0d58c4659d",
       "dependsOn": [
-        "urn:cdx:a62283c5-1d87-5976-b010-e2446831d457/1#regensburg%3Aadminfrontend%3Abuild-46661275955-1"
+        "urn:cdx:6968754e-ad9b-505f-b7f7-fdc5a5b90797/1#regensburg%3Aadminfrontend%3Abuild-48066716035-1"
       ]
     },
     {
-      "ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-frontend@sha256:a89f2a023bd0ad86d5533db3dbc224c5ec83f7f4aba132d845e728d874e8d3d9",
+      "ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-frontend@sha256:dfefc4cd6baa0ba344581e9d92271b7a7c5a205dbd7b57eaf1063117ec5ce2e4",
       "dependsOn": [
-        "urn:cdx:7b6a43c5-65f6-5e62-af17-7629024b19f3/1#regensburg%3Afrontend%3Abuild-46661275955-1"
+        "urn:cdx:48b6b23b-9433-5abd-8c4b-a405d23ff447/1#regensburg%3Afrontend%3Abuild-48066716035-1"
       ]
     },
     {
-      "ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-backend@sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8",
+      "ref": "oci:ghcr.io/csi-foxbyte/regensburg-web-backend@sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a",
       "dependsOn": [
-        "urn:cdx:6f9dd2a6-cd99-5b5f-8093-4c4480977ceb/1#regensburg%3Abackend%3Abuild-46661275955-1"
+        "urn:cdx:bf1f8ed2-6ecc-5e54-8c7a-1ed81c010a2c/1#regensburg%3Abackend%3Abuild-48066716035-1"
       ]
     },
     {

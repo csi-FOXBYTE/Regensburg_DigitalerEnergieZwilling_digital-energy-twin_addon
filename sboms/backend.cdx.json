@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:6f9dd2a6-cd99-5b5f-8093-4c4480977ceb",
+  "serialNumber": "urn:uuid:bf1f8ed2-6ecc-5e54-8c7a-1ed81c010a2c",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-01T13:53:12.000Z",
+    "timestamp": "2026-12-08T13:07:06.000Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -28,8 +28,8 @@
     "component": {
       "type": "application",
       "name": "rg-dez-backend",
-      "version": "build-46661275955-1",
-      "bom-ref": "regensburg:backend:build-46661275955-1",
+      "version": "build-48066716035-1",
+      "bom-ref": "regensburg:backend:build-48066716035-1",
       "licenses": [
         {
           "license": {
@@ -61,11 +61,11 @@
         },
         {
           "name": "vcs:commit",
-          "value": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+          "value": "835d9538e3c4b16057ee40db629e066d2d1338ae"
         },
         {
           "name": "regensburg:build",
-          "value": "46661275955-1"
+          "value": "48066716035-1"
         },
         {
           "name": "sbom:source-state",
@@ -92,7 +92,7 @@
       },
       {
         "name": "regensburg:release-source",
-        "value": "0f6795a6f8e24f4a7532228d4bc9c370c4d3b1c5"
+        "value": "835d9538e3c4b16057ee40db629e066d2d1338ae"
       },
       {
         "name": "regensburg:release-inventory",
@@ -100,7 +100,7 @@
       },
       {
         "name": "regensburg:image-digest",
-        "value": "sha256:7e17497ae7da9f4d78ddba249db8dccd740a5672419a17c21e4315b6b1773bc8"
+        "value": "sha256:65bac517f25afb1edd62a40f77a06d5b5ce7fcc1f68eca224c93026a2587bf8a"
       }
     ]
   },
@@ -1112,6 +1112,67 @@
     },
     {
       "type": "library",
+      "name": "dotenv",
+      "version": "17.4.2",
+      "purl": "pkg:npm/dotenv@17.4.2",
+      "bom-ref": "pkg:npm/dotenv@17.4.2",
+      "description": "Loads environment variables from .env file",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/dotenv/-/dotenv-17.4.2.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9c8e14dd3a2db4a01c003f4b2ee77809bedbd90ced40c5047c76ef8531f4f5ba974f19d289ef169e33c02d5fd6302ac967a515fea1c9e8bd373aa3b72dc75867"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/motdotla/dotenv#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/motdotla/dotenv.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/motdotla/dotenv/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "direct runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "chokidar",
       "version": "5.0.0",
       "purl": "pkg:npm/chokidar@5.0.0",
@@ -1151,67 +1212,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/paulmillr/chokidar/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "direct runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "dotenv",
-      "version": "17.4.2",
-      "purl": "pkg:npm/dotenv@17.4.2",
-      "bom-ref": "pkg:npm/dotenv@17.4.2",
-      "description": "Loads environment variables from .env file",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-2-Clause"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/dotenv/-/dotenv-17.4.2.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "9c8e14dd3a2db4a01c003f4b2ee77809bedbd90ced40c5047c76ef8531f4f5ba974f19d289ef169e33c02d5fd6302ac967a515fea1c9e8bd373aa3b72dc75867"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/motdotla/dotenv#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/motdotla/dotenv.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/motdotla/dotenv/issues"
         }
       ],
       "properties": [
@@ -2305,72 +2305,6 @@
     },
     {
       "type": "library",
-      "name": "typedoc",
-      "version": "0.28.20",
-      "purl": "pkg:npm/typedoc@0.28.20",
-      "bom-ref": "pkg:npm/typedoc@0.28.20",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "Create api documentation for TypeScript projects.",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/typedoc/-/typedoc-0.28.20.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "b922aa921f02af8f2f9659c4cbe8dd68080e791e98f900815bbbac814b0a8fb80911f47bb2dc3d53f7c4e3d2c19e3dad3d128f63473410125259ef40a699a996"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://typedoc.org"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/TypeStrong/TypeDoc.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/TypeStrong/TypeDoc/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "tsdown",
       "version": "0.21.0",
       "purl": "pkg:npm/tsdown@0.21.0",
@@ -2437,6 +2371,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/rolldown/tsdown/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typedoc",
+      "version": "0.28.20",
+      "purl": "pkg:npm/typedoc@0.28.20",
+      "bom-ref": "pkg:npm/typedoc@0.28.20",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "Create api documentation for TypeScript projects.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/typedoc/-/typedoc-0.28.20.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b922aa921f02af8f2f9659c4cbe8dd68080e791e98f900815bbbac814b0a8fb80911f47bb2dc3d53f7c4e3d2c19e3dad3d128f63473410125259ef40a699a996"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://typedoc.org"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/TypeStrong/TypeDoc.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/TypeStrong/TypeDoc/issues"
         }
       ]
     },
@@ -9171,6 +9171,72 @@
     },
     {
       "type": "library",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
+      "authors": [
+        {
+          "name": "Alexey Raspopov"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/alexeyraspopov/picocolors#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/alexeyraspopov/picocolors.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/alexeyraspopov/picocolors/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "pack",
       "version": "0.1.4",
       "purl": "pkg:npm/%40publint/pack@0.1.4",
@@ -9238,72 +9304,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/publint/publint/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "picocolors",
-      "version": "1.1.1",
-      "purl": "pkg:npm/picocolors@1.1.1",
-      "bom-ref": "pkg:npm/picocolors@1.1.1",
-      "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
-      "authors": [
-        {
-          "name": "Alexey Raspopov"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "ISC"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/alexeyraspopov/picocolors#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/alexeyraspopov/picocolors.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/alexeyraspopov/picocolors/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
         }
       ]
     },
@@ -9513,72 +9513,6 @@
     },
     {
       "type": "library",
-      "name": "glob",
-      "version": "14.0.7",
-      "purl": "pkg:npm/glob@14.0.7",
-      "bom-ref": "pkg:npm/glob@14.0.7",
-      "description": "the most correct and second fastest glob implementation in JavaScript",
-      "authors": [
-        {
-          "name": "Isaac Z. Schlueter"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BlueOak-1.0.0"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/glob/-/glob-14.0.7.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "a1bf0fd156f212370b1b6c9c3589b3621663eb992470de5beedb799a81a14eadeb917b6e53c301fa2d062333ed2e7487545d8390ae0cfa7411a230efb0e19527"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/isaacs/node-glob#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+ssh://git@github.com/isaacs/node-glob.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/isaacs/node-glob/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "json5",
       "version": "2.2.3",
       "purl": "pkg:npm/json5@2.2.3",
@@ -9645,6 +9579,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/json5/json5/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "glob",
+      "version": "14.0.7",
+      "purl": "pkg:npm/glob@14.0.7",
+      "bom-ref": "pkg:npm/glob@14.0.7",
+      "description": "the most correct and second fastest glob implementation in JavaScript",
+      "authors": [
+        {
+          "name": "Isaac Z. Schlueter"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BlueOak-1.0.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/glob/-/glob-14.0.7.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a1bf0fd156f212370b1b6c9c3589b3621663eb992470de5beedb799a81a14eadeb917b6e53c301fa2d062333ed2e7487545d8390ae0cfa7411a230efb0e19527"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/isaacs/node-glob#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+ssh://git@github.com/isaacs/node-glob.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/isaacs/node-glob/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
         }
       ]
     },
@@ -9777,209 +9777,6 @@
         {
           "name": "sbom:notes",
           "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "mini-shiki",
-      "version": "3.23.0",
-      "purl": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
-      "bom-ref": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "group": "@gerrit0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@gerrit0/mini-shiki/-/mini-shiki-3.23.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "6c430e4651b472a763572084b94d1c0d06ce4565fe91809ea34915d656f11796ede2bed2203da5f5baacc4910cd339dd6b1a4e513eeb882c88544baaabf627c6"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/Gerrit0/mini-shiki#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/Gerrit0/mini-shiki.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Gerrit0/mini-shiki/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "lunr",
-      "version": "2.3.9",
-      "purl": "pkg:npm/lunr@2.3.9",
-      "bom-ref": "pkg:npm/lunr@2.3.9",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "Simple full-text search in your browser.",
-      "authors": [
-        {
-          "name": "Oliver Nightingale"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/lunr/-/lunr-2.3.9.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "cd35370da65a17746df6b84ddee04c1900f7743dbfbc542a9ef6420efe1d97988ecead88650a93c6ef74af813927e9cfef42778a5a950ab6e1a3679669e5bc3b"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://lunrjs.com"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/olivernn/lunr.js.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/olivernn/lunr.js/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "markdown-it",
-      "version": "14.3.3",
-      "purl": "pkg:npm/markdown-it@14.3.3",
-      "bom-ref": "pkg:npm/markdown-it@14.3.3",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "Markdown-it - modern pluggable markdown parser.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/markdown-it/-/markdown-it-14.3.3.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "2fffed0c09234e324253aa4151205382cdca83822755a66e519a20fdbe95d7650a85c0d0ed2efcf3bee26db09a9d1131c0fb983f50990fb19dd9dc52cb519746"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/markdown-it/markdown-it#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/markdown-it/markdown-it.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/markdown-it/markdown-it/issues"
         }
       ]
     },
@@ -11020,6 +10817,209 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/Gugustinette/unrun/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "lunr",
+      "version": "2.3.9",
+      "purl": "pkg:npm/lunr@2.3.9",
+      "bom-ref": "pkg:npm/lunr@2.3.9",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "Simple full-text search in your browser.",
+      "authors": [
+        {
+          "name": "Oliver Nightingale"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/lunr/-/lunr-2.3.9.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cd35370da65a17746df6b84ddee04c1900f7743dbfbc542a9ef6420efe1d97988ecead88650a93c6ef74af813927e9cfef42778a5a950ab6e1a3679669e5bc3b"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://lunrjs.com"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/olivernn/lunr.js.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/olivernn/lunr.js/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mini-shiki",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
+      "bom-ref": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "group": "@gerrit0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@gerrit0/mini-shiki/-/mini-shiki-3.23.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "6c430e4651b472a763572084b94d1c0d06ce4565fe91809ea34915d656f11796ede2bed2203da5f5baacc4910cd339dd6b1a4e513eeb882c88544baaabf627c6"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/Gerrit0/mini-shiki#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/Gerrit0/mini-shiki.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Gerrit0/mini-shiki/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markdown-it",
+      "version": "14.3.3",
+      "purl": "pkg:npm/markdown-it@14.3.3",
+      "bom-ref": "pkg:npm/markdown-it@14.3.3",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "Markdown-it - modern pluggable markdown parser.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/markdown-it/-/markdown-it-14.3.3.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2fffed0c09234e324253aa4151205382cdca83822755a66e519a20fdbe95d7650a85c0d0ed2efcf3bee26db09a9d1131c0fb983f50990fb19dd9dc52cb519746"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/markdown-it/markdown-it#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/markdown-it/markdown-it.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/markdown-it/markdown-it/issues"
         }
       ]
     },
@@ -14542,6 +14542,72 @@
     },
     {
       "type": "library",
+      "name": "range-parser",
+      "version": "1.2.1",
+      "purl": "pkg:npm/range-parser@1.2.1",
+      "bom-ref": "pkg:npm/range-parser@1.2.1",
+      "description": "Range header field string parser",
+      "authors": [
+        {
+          "name": "TJ Holowaychuk"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1eb82cc7ea2baa8ca09e68456ca68713a736f7a27e1d30105e8c4417a80dba944e9a6189468cb37c6ddc700bdea8206bc2bff6cb143905577f1939796a03b04a"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/jshttp/range-parser#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/jshttp/range-parser.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/jshttp/range-parser/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "qs",
       "version": "6.16.1",
       "purl": "pkg:npm/qs@6.16.1",
@@ -14642,72 +14708,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/pillarjs/router/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "range-parser",
-      "version": "1.2.1",
-      "purl": "pkg:npm/range-parser@1.2.1",
-      "bom-ref": "pkg:npm/range-parser@1.2.1",
-      "description": "Range header field string parser",
-      "authors": [
-        {
-          "name": "TJ Holowaychuk"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/range-parser/-/range-parser-1.2.1.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "1eb82cc7ea2baa8ca09e68456ca68713a736f7a27e1d30105e8c4417a80dba944e9a6189468cb37c6ddc700bdea8206bc2bff6cb143905577f1939796a03b04a"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/jshttp/range-parser#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/jshttp/range-parser.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/jshttp/range-parser/issues"
         }
       ],
       "properties": [
@@ -16304,15 +16304,15 @@
     },
     {
       "type": "library",
-      "name": "engines",
+      "name": "config",
       "version": "6.19.3",
-      "purl": "pkg:npm/%40prisma/engines@6.19.3",
-      "bom-ref": "pkg:npm/%40prisma/engines@6.19.3",
+      "purl": "pkg:npm/%40prisma/config@6.19.3",
+      "bom-ref": "pkg:npm/%40prisma/config@6.19.3",
       "group": "@prisma",
-      "description": "This package is intended for Prisma's internal use",
+      "description": "Internal package used to define and read Prisma configuration files",
       "authors": [
         {
-          "name": "Tim Suchanek"
+          "name": "Alberto Schiabel"
         }
       ],
       "licenses": [
@@ -16325,11 +16325,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@prisma/engines/-/engines-6.19.3.tgz",
+          "url": "https://registry.npmjs.org/@prisma/config/-/config-6.19.3.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "452631b65605979a49f1978f80cbf4959f48cd508e7533ce7a0aecdaa71b00416b048d46df787ac320bd92342fa340e7604844558d17e0bb2e1475cb29093cf2"
+              "content": "0813d3e38063950c44b7c9223046ae8e2d961d30e854138a97b5257b05e652004f9ebfe83d1642de9b1c8b97212676261f48af108a20d8e53d3c65a8922dc32d"
             }
           ]
         },
@@ -16371,15 +16371,15 @@
     },
     {
       "type": "library",
-      "name": "config",
+      "name": "engines",
       "version": "6.19.3",
-      "purl": "pkg:npm/%40prisma/config@6.19.3",
-      "bom-ref": "pkg:npm/%40prisma/config@6.19.3",
+      "purl": "pkg:npm/%40prisma/engines@6.19.3",
+      "bom-ref": "pkg:npm/%40prisma/engines@6.19.3",
       "group": "@prisma",
-      "description": "Internal package used to define and read Prisma configuration files",
+      "description": "This package is intended for Prisma's internal use",
       "authors": [
         {
-          "name": "Alberto Schiabel"
+          "name": "Tim Suchanek"
         }
       ],
       "licenses": [
@@ -16392,11 +16392,11 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@prisma/config/-/config-6.19.3.tgz",
+          "url": "https://registry.npmjs.org/@prisma/engines/-/engines-6.19.3.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "0813d3e38063950c44b7c9223046ae8e2d961d30e854138a97b5257b05e652004f9ebfe83d1642de9b1c8b97212676261f48af108a20d8e53d3c65a8922dc32d"
+              "content": "452631b65605979a49f1978f80cbf4959f48cd508e7533ce7a0aecdaa71b00416b048d46df787ac320bd92342fa340e7604844558d17e0bb2e1475cb29093cf2"
             }
           ]
         },
@@ -16703,72 +16703,6 @@
     },
     {
       "type": "library",
-      "name": "jsonify",
-      "version": "0.0.1",
-      "purl": "pkg:npm/jsonify@0.0.1",
-      "bom-ref": "pkg:npm/jsonify@0.0.1",
-      "description": "JSON without touching any globals",
-      "authors": [
-        {
-          "name": "Douglas Crockford"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "name": "Public Domain"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/jsonify/-/jsonify-0.0.1.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "dbf2a2d06726baa4ab805c9e950abd334e72ecf4b4984c2e233adfddfd5f3ea9150d546f66b3d9b5548c1f1760a3c02ad2cc4039bfdcaf66aaa80dcb7961d53e"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/ljharb/jsonify#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/ljharb/jsonify.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/ljharb/jsonify/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "object-keys",
       "version": "1.1.1",
       "purl": "pkg:npm/object-keys@1.1.1",
@@ -16808,6 +16742,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/ljharb/object-keys/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonify",
+      "version": "0.0.1",
+      "purl": "pkg:npm/jsonify@0.0.1",
+      "bom-ref": "pkg:npm/jsonify@0.0.1",
+      "description": "JSON without touching any globals",
+      "authors": [
+        {
+          "name": "Douglas Crockford"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Public Domain"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jsonify/-/jsonify-0.0.1.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "dbf2a2d06726baa4ab805c9e950abd334e72ecf4b4984c2e233adfddfd5f3ea9150d546f66b3d9b5548c1f1760a3c02ad2cc4039bfdcaf66aaa80dcb7961d53e"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/ljharb/jsonify#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/ljharb/jsonify.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/ljharb/jsonify/issues"
         }
       ],
       "properties": [
@@ -18836,72 +18836,6 @@
     },
     {
       "type": "library",
-      "name": "set-cookie-parser",
-      "version": "2.7.2",
-      "purl": "pkg:npm/set-cookie-parser@2.7.2",
-      "bom-ref": "pkg:npm/set-cookie-parser@2.7.2",
-      "description": "Parses set-cookie headers into objects",
-      "authors": [
-        {
-          "name": "Nathan Friedly"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "a1e33596953f52f853c70fa0ddc21fc571f225173fba275ddf22b53f6e368331ddb34b9d401633b37cbc8f8802096f9927b69dd3272d95df1160ef9b76eae5bf"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/nfriedly/set-cookie-parser"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/nfriedly/set-cookie-parser.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/nfriedly/set-cookie-parser/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "process-warning",
       "version": "4.0.1",
       "purl": "pkg:npm/process-warning@4.0.1",
@@ -18941,6 +18875,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/fastify/fastify-warning/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "set-cookie-parser",
+      "version": "2.7.2",
+      "purl": "pkg:npm/set-cookie-parser@2.7.2",
+      "bom-ref": "pkg:npm/set-cookie-parser@2.7.2",
+      "description": "Parses set-cookie headers into objects",
+      "authors": [
+        {
+          "name": "Nathan Friedly"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "a1e33596953f52f853c70fa0ddc21fc571f225173fba275ddf22b53f6e368331ddb34b9d401633b37cbc8f8802096f9927b69dd3272d95df1160ef9b76eae5bf"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/nfriedly/set-cookie-parser"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/nfriedly/set-cookie-parser.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/nfriedly/set-cookie-parser/issues"
         }
       ],
       "properties": [
@@ -19298,78 +19298,6 @@
     },
     {
       "type": "library",
-      "name": "engine-oniguruma",
-      "version": "3.23.0",
-      "purl": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
-      "bom-ref": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "group": "@shikijs",
-      "description": "Engine for Shiki using Oniguruma RegExp engine in WebAssembly",
-      "authors": [
-        {
-          "name": "Anthony Fu"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@shikijs/engine-oniguruma/-/engine-oniguruma-3.23.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "d67588370297c4a28ba8f89b4f97f8a4014b7a3f68673413b1bcbcf78d8e4e5b09cce059d0c58a8b0cccb1dfa3873bbc60f08702cc069e737562d41f8ab2f7e6"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/shikijs/shiki#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/shikijs/shiki.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/shikijs/shiki/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "path-scurry",
       "version": "3.0.3",
       "purl": "pkg:npm/path-scurry@3.0.3",
@@ -19431,695 +19359,6 @@
         {
           "name": "sbom:notes",
           "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "langs",
-      "version": "3.23.0",
-      "purl": "pkg:npm/%40shikijs/langs@3.23.0",
-      "bom-ref": "pkg:npm/%40shikijs/langs@3.23.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "group": "@shikijs",
-      "description": "TextMate grammars for Shiki in ESM",
-      "authors": [
-        {
-          "name": "Anthony Fu"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@shikijs/langs/-/langs-3.23.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "d84a785b745ee5a075ffad914984089caf663371ec2de07dd5c1eace700932eca5aa3ccd54054232735644716d70d1d7b283516b23fdcf5aa3e12ab79cca985e"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/shikijs/shiki#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/shikijs/shiki.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/shikijs/shiki/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "themes",
-      "version": "3.23.0",
-      "purl": "pkg:npm/%40shikijs/themes@3.23.0",
-      "bom-ref": "pkg:npm/%40shikijs/themes@3.23.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "group": "@shikijs",
-      "description": "TextMate themes for Shiki in ESM",
-      "authors": [
-        {
-          "name": "Anthony Fu"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@shikijs/themes/-/themes-3.23.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "e6ac9261ad598004f5f0747fca910d2fd71448639e236c7ee08bd826ee0981525d8b39fa906e226b94358c310e8bb8136cde116ee62d9878745b779c70eae330"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/shikijs/shiki#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/shikijs/shiki.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/shikijs/shiki/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "types",
-      "version": "3.23.0",
-      "purl": "pkg:npm/%40shikijs/types@3.23.0",
-      "bom-ref": "pkg:npm/%40shikijs/types@3.23.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "group": "@shikijs",
-      "description": "Type definitions for Shiki",
-      "authors": [
-        {
-          "name": "Anthony Fu"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@shikijs/types/-/types-3.23.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "dc96791d73997d88ec612934c8fc01ae4ba9c9848ba40136e907341cb8218593464d983f48ac57208828c4ea6699e40fd114520c94e4d7fbcf7f0f6d6f0fa349"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/shikijs/shiki#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/shikijs/shiki.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/shikijs/shiki/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "vscode-textmate",
-      "version": "10.1.0",
-      "purl": "pkg:npm/%40shikijs/vscode-textmate@10.1.0",
-      "bom-ref": "pkg:npm/%40shikijs/vscode-textmate@10.1.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "group": "@shikijs",
-      "description": "Shiki's fork of `vscode-textmate`",
-      "authors": [
-        {
-          "name": "Microsoft Corporation"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@shikijs/vscode-textmate/-/vscode-textmate-10.1.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "71506e84342305968d313c01aae61f3f276b50ff84de113aa1819ab31f21e99ace0c833bfebfa0c4b0d775debaa2ccdbae08191c49ed744ea3fb9818215c8c59"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/shikijs/vscode-textmate#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/shikijs/vscode-textmate.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/shikijs/vscode-textmate/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "argparse",
-      "version": "2.0.1",
-      "purl": "pkg:npm/argparse@2.0.1",
-      "bom-ref": "pkg:npm/argparse@2.0.1",
-      "description": "CLI arguments parser. Native port of python's argparse.",
-      "licenses": [
-        {
-          "license": {
-            "id": "Python-2.0"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "f3ef56a9e6db173a57f4e47e59ae8edbd6ac22881e44ccdc1ad00835da4c1c7c80835d1fd3969215505b704a867ff3d7c35123019faadbf6c4060dc3beeacadd"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/nodeca/argparse#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/nodeca/argparse.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/nodeca/argparse/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "entities",
-      "version": "4.5.0",
-      "purl": "pkg:npm/entities@4.5.0",
-      "bom-ref": "pkg:npm/entities@4.5.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "Encode & decode XML and HTML entities with ease & speed",
-      "authors": [
-        {
-          "name": "Felix Boehm"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-2-Clause"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/entities/-/entities-4.5.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "5748631f87463e1f40a39a74328458e8156ab700a3873eaf2392d3f00279e47fb883dff8bdb1f1d48e787d2d17b9c94b8431c0acf40288c8c3c6368bf1f3f187"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/fb55/entities#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/fb55/entities.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/fb55/entities/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "linkify-it",
-      "version": "5.0.2",
-      "purl": "pkg:npm/linkify-it@5.0.2",
-      "bom-ref": "pkg:npm/linkify-it@5.0.2",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "Links recognition library with FULL unicode support",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/linkify-it/-/linkify-it-5.0.2.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "38d4e6da308c0156638106bf172d6449c5ecb8ea05e4d3d3b28141744d4a548676bc087fafdf81aa8fb48c83420589dabd33d0673dfc43315399eefd10da0ddd"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/markdown-it/linkify-it#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/markdown-it/linkify-it.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/markdown-it/linkify-it/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "mdurl",
-      "version": "2.0.0",
-      "purl": "pkg:npm/mdurl@2.0.0",
-      "bom-ref": "pkg:npm/mdurl@2.0.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "URL utilities for markdown-it",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/mdurl/-/mdurl-2.0.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "2dffbdfb6afe4dda79c170d70b83dc2018d30edab850a8c23cc421288bb3a49356d1bf7a915a92c16d1b4fb1614527e602215880ff92091bddac3a337e1d14e7"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/markdown-it/mdurl#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/markdown-it/mdurl.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/markdown-it/mdurl/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "punycode.js",
-      "version": "2.3.1",
-      "purl": "pkg:npm/punycode.js@2.3.1",
-      "bom-ref": "pkg:npm/punycode.js@2.3.1",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms.",
-      "authors": [
-        {
-          "name": "Mathias Bynens"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/punycode.js/-/punycode.js-2.3.1.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "bb11481d4d189476210d0b55e11f49e9ae7648bc76f010a34fee227a1ec819b83054958efa49b8df5738c9195111402c026b7fb8c8d05324073443dfd0cdfd08"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://mths.be/punycode"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/mathiasbynens/punycode.js.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/mathiasbynens/punycode.js/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "uc.micro",
-      "version": "2.1.0",
-      "purl": "pkg:npm/uc.micro@2.1.0",
-      "bom-ref": "pkg:npm/uc.micro@2.1.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "Micro subset of unicode data files for markdown-it projects.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/uc.micro/-/uc.micro-2.1.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "0110c99a986676f524e86970ef2f434366c590a047c101cb8b696c687e8f3e6cff29af6c14e06c065ba8ce10e5b569a7bfdbbf705e91b7cef39d14cf57eca9fc"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/markdown-it/uc.micro#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/markdown-it/uc.micro.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/markdown-it/uc.micro/issues"
         }
       ]
     },
@@ -20831,77 +20070,6 @@
     },
     {
       "type": "library",
-      "name": "fdir",
-      "version": "6.5.0",
-      "purl": "pkg:npm/fdir@6.5.0",
-      "bom-ref": "pkg:npm/fdir@6.5.0",
-      "scope": "excluded",
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ],
-      "description": "The fastest directory crawler & globbing alternative to glob, fast-glob, & tiny-glob. Crawls 1m files in < 1s",
-      "authors": [
-        {
-          "name": "thecodrr"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/thecodrr/fdir#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/thecodrr/fdir.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/thecodrr/fdir/issues"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "get-tsconfig",
       "version": "4.14.3",
       "purl": "pkg:npm/get-tsconfig@4.14.3",
@@ -20968,6 +20136,77 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/privatenumber/get-tsconfig/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fdir",
+      "version": "6.5.0",
+      "purl": "pkg:npm/fdir@6.5.0",
+      "bom-ref": "pkg:npm/fdir@6.5.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "The fastest directory crawler & globbing alternative to glob, fast-glob, & tiny-glob. Crawls 1m files in < 1s",
+      "authors": [
+        {
+          "name": "thecodrr"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/thecodrr/fdir#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/thecodrr/fdir.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/thecodrr/fdir/issues"
         }
       ]
     },
@@ -21116,6 +20355,767 @@
     },
     {
       "type": "library",
+      "name": "engine-oniguruma",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
+      "bom-ref": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "group": "@shikijs",
+      "description": "Engine for Shiki using Oniguruma RegExp engine in WebAssembly",
+      "authors": [
+        {
+          "name": "Anthony Fu"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@shikijs/engine-oniguruma/-/engine-oniguruma-3.23.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d67588370297c4a28ba8f89b4f97f8a4014b7a3f68673413b1bcbcf78d8e4e5b09cce059d0c58a8b0cccb1dfa3873bbc60f08702cc069e737562d41f8ab2f7e6"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/shikijs/shiki#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/shikijs/shiki.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/shikijs/shiki/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "langs",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/langs@3.23.0",
+      "bom-ref": "pkg:npm/%40shikijs/langs@3.23.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "group": "@shikijs",
+      "description": "TextMate grammars for Shiki in ESM",
+      "authors": [
+        {
+          "name": "Anthony Fu"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@shikijs/langs/-/langs-3.23.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "d84a785b745ee5a075ffad914984089caf663371ec2de07dd5c1eace700932eca5aa3ccd54054232735644716d70d1d7b283516b23fdcf5aa3e12ab79cca985e"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/shikijs/shiki#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/shikijs/shiki.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/shikijs/shiki/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "themes",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/themes@3.23.0",
+      "bom-ref": "pkg:npm/%40shikijs/themes@3.23.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "group": "@shikijs",
+      "description": "TextMate themes for Shiki in ESM",
+      "authors": [
+        {
+          "name": "Anthony Fu"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@shikijs/themes/-/themes-3.23.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e6ac9261ad598004f5f0747fca910d2fd71448639e236c7ee08bd826ee0981525d8b39fa906e226b94358c310e8bb8136cde116ee62d9878745b779c70eae330"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/shikijs/shiki#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/shikijs/shiki.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/shikijs/shiki/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "types",
+      "version": "3.23.0",
+      "purl": "pkg:npm/%40shikijs/types@3.23.0",
+      "bom-ref": "pkg:npm/%40shikijs/types@3.23.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "group": "@shikijs",
+      "description": "Type definitions for Shiki",
+      "authors": [
+        {
+          "name": "Anthony Fu"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@shikijs/types/-/types-3.23.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "dc96791d73997d88ec612934c8fc01ae4ba9c9848ba40136e907341cb8218593464d983f48ac57208828c4ea6699e40fd114520c94e4d7fbcf7f0f6d6f0fa349"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/shikijs/shiki#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/shikijs/shiki.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/shikijs/shiki/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "vscode-textmate",
+      "version": "10.1.0",
+      "purl": "pkg:npm/%40shikijs/vscode-textmate@10.1.0",
+      "bom-ref": "pkg:npm/%40shikijs/vscode-textmate@10.1.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "group": "@shikijs",
+      "description": "Shiki's fork of `vscode-textmate`",
+      "authors": [
+        {
+          "name": "Microsoft Corporation"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@shikijs/vscode-textmate/-/vscode-textmate-10.1.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "71506e84342305968d313c01aae61f3f276b50ff84de113aa1819ab31f21e99ace0c833bfebfa0c4b0d775debaa2ccdbae08191c49ed744ea3fb9818215c8c59"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/shikijs/vscode-textmate#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/shikijs/vscode-textmate.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/shikijs/vscode-textmate/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "argparse",
+      "version": "2.0.1",
+      "purl": "pkg:npm/argparse@2.0.1",
+      "bom-ref": "pkg:npm/argparse@2.0.1",
+      "description": "CLI arguments parser. Native port of python's argparse.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Python-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f3ef56a9e6db173a57f4e47e59ae8edbd6ac22881e44ccdc1ad00835da4c1c7c80835d1fd3969215505b704a867ff3d7c35123019faadbf6c4060dc3beeacadd"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/nodeca/argparse#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/nodeca/argparse.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/nodeca/argparse/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "entities",
+      "version": "4.5.0",
+      "purl": "pkg:npm/entities@4.5.0",
+      "bom-ref": "pkg:npm/entities@4.5.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "Encode & decode XML and HTML entities with ease & speed",
+      "authors": [
+        {
+          "name": "Felix Boehm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/entities/-/entities-4.5.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "5748631f87463e1f40a39a74328458e8156ab700a3873eaf2392d3f00279e47fb883dff8bdb1f1d48e787d2d17b9c94b8431c0acf40288c8c3c6368bf1f3f187"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/fb55/entities#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/fb55/entities.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/fb55/entities/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "linkify-it",
+      "version": "5.0.2",
+      "purl": "pkg:npm/linkify-it@5.0.2",
+      "bom-ref": "pkg:npm/linkify-it@5.0.2",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "Links recognition library with FULL unicode support",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/linkify-it/-/linkify-it-5.0.2.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "38d4e6da308c0156638106bf172d6449c5ecb8ea05e4d3d3b28141744d4a548676bc087fafdf81aa8fb48c83420589dabd33d0673dfc43315399eefd10da0ddd"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/markdown-it/linkify-it#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/markdown-it/linkify-it.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/markdown-it/linkify-it/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "2.0.0",
+      "purl": "pkg:npm/mdurl@2.0.0",
+      "bom-ref": "pkg:npm/mdurl@2.0.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "URL utilities for markdown-it",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/mdurl/-/mdurl-2.0.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2dffbdfb6afe4dda79c170d70b83dc2018d30edab850a8c23cc421288bb3a49356d1bf7a915a92c16d1b4fb1614527e602215880ff92091bddac3a337e1d14e7"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/markdown-it/mdurl#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/markdown-it/mdurl.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/markdown-it/mdurl/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "uc.micro",
+      "version": "2.1.0",
+      "purl": "pkg:npm/uc.micro@2.1.0",
+      "bom-ref": "pkg:npm/uc.micro@2.1.0",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "Micro subset of unicode data files for markdown-it projects.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/uc.micro/-/uc.micro-2.1.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "0110c99a986676f524e86970ef2f434366c590a047c101cb8b696c687e8f3e6cff29af6c14e06c065ba8ce10e5b569a7bfdbbf705e91b7cef39d14cf57eca9fc"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/markdown-it/uc.micro#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/markdown-it/uc.micro.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/markdown-it/uc.micro/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "punycode.js",
+      "version": "2.3.1",
+      "purl": "pkg:npm/punycode.js@2.3.1",
+      "bom-ref": "pkg:npm/punycode.js@2.3.1",
+      "scope": "excluded",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ],
+      "description": "A robust Punycode converter that fully complies to RFC 3492 and RFC 5891, and works on nearly all JavaScript platforms.",
+      "authors": [
+        {
+          "name": "Mathias Bynens"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/punycode.js/-/punycode.js-2.3.1.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bb11481d4d189476210d0b55e11f49e9ae7648bc76f010a34fee227a1ec819b83054958efa49b8df5738c9195111402c026b7fb8c8d05324073443dfd0cdfd08"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://mths.be/punycode"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/mathiasbynens/punycode.js.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mathiasbynens/punycode.js/issues"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "acorn-import-attributes",
       "version": "1.9.5",
       "purl": "pkg:npm/acorn-import-attributes@1.9.5",
@@ -21248,6 +21248,72 @@
     },
     {
       "type": "library",
+      "name": "module-details-from-path",
+      "version": "1.0.4",
+      "purl": "pkg:npm/module-details-from-path@1.0.4",
+      "bom-ref": "pkg:npm/module-details-from-path@1.0.4",
+      "description": "Resolve npm package details, like name and base path, given an absolute path to a file inside a package",
+      "authors": [
+        {
+          "name": "Thomas Watson"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/module-details-from-path/-/module-details-from-path-1.0.4.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "10658a83100b18c833bf1605d54c864f2d075d7ff6bc72e4c3af8dbc3296da3ca959b1e98d0ba3e1431ca905971c444985518a8a4a254f4e86ddb70a7b87e2ef"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/watson/module-details-from-path#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/watson/module-details-from-path.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/watson/module-details-from-path/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "ms",
       "version": "2.0.2",
       "purl": "pkg:npm/%40lukeed/ms@2.0.2",
@@ -21315,14 +21381,14 @@
     },
     {
       "type": "library",
-      "name": "module-details-from-path",
-      "version": "1.0.4",
-      "purl": "pkg:npm/module-details-from-path@1.0.4",
-      "bom-ref": "pkg:npm/module-details-from-path@1.0.4",
-      "description": "Resolve npm package details, like name and base path, given an absolute path to a file inside a package",
+      "name": "fast-decode-uri-component",
+      "version": "1.0.1",
+      "purl": "pkg:npm/fast-decode-uri-component@1.0.1",
+      "bom-ref": "pkg:npm/fast-decode-uri-component@1.0.1",
+      "description": "Fast and safe decodeURIComponent",
       "authors": [
         {
-          "name": "Thomas Watson"
+          "name": "Tomas Della Vedova - @delvedor"
         }
       ],
       "licenses": [
@@ -21335,25 +21401,25 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/module-details-from-path/-/module-details-from-path-1.0.4.tgz",
+          "url": "https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "10658a83100b18c833bf1605d54c864f2d075d7ff6bc72e4c3af8dbc3296da3ca959b1e98d0ba3e1431ca905971c444985518a8a4a254f4e86ddb70a7b87e2ef"
+              "content": "58a80a5a0e5e531bd1646c16f05bdf6da1fb0174a1d9c2fede3e5f306cd4302c56049ddd5776bb5b3f32d9ffee4347b707a5a6a1d0f7a12e788d343d1d54c822"
             }
           ]
         },
         {
           "type": "website",
-          "url": "https://github.com/watson/module-details-from-path#readme"
+          "url": "https://github.com/delvedor/fast-decode-uri-component#readme"
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/watson/module-details-from-path.git"
+          "url": "git+https://github.com/delvedor/fast-decode-uri-component.git"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/watson/module-details-from-path/issues"
+          "url": "https://github.com/delvedor/fast-decode-uri-component/issues"
         }
       ],
       "properties": [
@@ -21420,72 +21486,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/broofa/mime/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "fast-decode-uri-component",
-      "version": "1.0.1",
-      "purl": "pkg:npm/fast-decode-uri-component@1.0.1",
-      "bom-ref": "pkg:npm/fast-decode-uri-component@1.0.1",
-      "description": "Fast and safe decodeURIComponent",
-      "authors": [
-        {
-          "name": "Tomas Della Vedova - @delvedor"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/fast-decode-uri-component/-/fast-decode-uri-component-1.0.1.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "58a80a5a0e5e531bd1646c16f05bdf6da1fb0174a1d9c2fede3e5f306cd4302c56049ddd5776bb5b3f32d9ffee4347b707a5a6a1d0f7a12e788d343d1d54c822"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/delvedor/fast-decode-uri-component#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/delvedor/fast-decode-uri-component.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/delvedor/fast-decode-uri-component/issues"
         }
       ],
       "properties": [
@@ -22301,72 +22301,6 @@
     },
     {
       "type": "library",
-      "name": "tar-fs",
-      "version": "2.1.4",
-      "purl": "pkg:npm/tar-fs@2.1.4",
-      "bom-ref": "pkg:npm/tar-fs@2.1.4",
-      "description": "filesystem bindings for tar-stream",
-      "authors": [
-        {
-          "name": "Mathias Buus"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/tar-fs/-/tar-fs-2.1.4.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "983023c2665d87b2d34faa4d95e674e58b7ae470b713e36243397aef6bd01b7f2322b7a1b4993f27798dc0883ebd28503dc2c5fcb57b08c9c35babe38fab1f61"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/mafintosh/tar-fs"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/mafintosh/tar-fs.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/mafintosh/tar-fs/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "simple-get",
       "version": "4.0.1",
       "purl": "pkg:npm/simple-get@4.0.1",
@@ -22406,6 +22340,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/feross/simple-get/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tar-fs",
+      "version": "2.1.4",
+      "purl": "pkg:npm/tar-fs@2.1.4",
+      "bom-ref": "pkg:npm/tar-fs@2.1.4",
+      "description": "filesystem bindings for tar-stream",
+      "authors": [
+        {
+          "name": "Mathias Buus"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/tar-fs/-/tar-fs-2.1.4.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "983023c2665d87b2d34faa4d95e674e58b7ae470b713e36243397aef6bd01b7f2322b7a1b4993f27798dc0883ebd28503dc2c5fcb57b08c9c35babe38fab1f61"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/mafintosh/tar-fs"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/mafintosh/tar-fs.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mafintosh/tar-fs/issues"
         }
       ],
       "properties": [
@@ -22830,67 +22830,6 @@
     },
     {
       "type": "library",
-      "name": "negotiator",
-      "version": "1.0.0",
-      "purl": "pkg:npm/negotiator@1.0.0",
-      "bom-ref": "pkg:npm/negotiator@1.0.0",
-      "description": "HTTP content negotiation",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "f0e7ecfc051087c31a11cae5ab9c4e5f4090f72a53179765efc9a394c35f38ad3c7f3a604c741140f07170f944b48c34c91a70b3e668ff7afee5645bcbbbb71a"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/jshttp/negotiator#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/jshttp/negotiator.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/jshttp/negotiator/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "bytes",
       "version": "3.1.2",
       "purl": "pkg:npm/bytes@3.1.2",
@@ -22930,6 +22869,67 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/visionmedia/bytes.js/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "negotiator",
+      "version": "1.0.0",
+      "purl": "pkg:npm/negotiator@1.0.0",
+      "bom-ref": "pkg:npm/negotiator@1.0.0",
+      "description": "HTTP content negotiation",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/negotiator/-/negotiator-1.0.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f0e7ecfc051087c31a11cae5ab9c4e5f4090f72a53179765efc9a394c35f38ad3c7f3a604c741140f07170f944b48c34c91a70b3e668ff7afee5645bcbbbb71a"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/jshttp/negotiator#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/jshttp/negotiator.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/jshttp/negotiator/issues"
         }
       ],
       "properties": [
@@ -23475,6 +23475,67 @@
     },
     {
       "type": "library",
+      "name": "forwarded",
+      "version": "0.2.0",
+      "purl": "pkg:npm/forwarded@0.2.0",
+      "bom-ref": "pkg:npm/forwarded@0.2.0",
+      "description": "Parse HTTP X-Forwarded-For header",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "6ee446d1fa41b511d24c238049eea10f6e7cb44b9b16844b6f864d03a3713151cdc3680e7301e8f70c9a6e5ccccce039cfdc40f4bd4a36393f36de8c4fd698a3"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/jshttp/forwarded#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/jshttp/forwarded.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/jshttp/forwarded/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "ipaddr.js",
       "version": "1.9.1",
       "purl": "pkg:npm/ipaddr.js@1.9.1",
@@ -23514,67 +23575,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/whitequark/ipaddr.js/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "forwarded",
-      "version": "0.2.0",
-      "purl": "pkg:npm/forwarded@0.2.0",
-      "bom-ref": "pkg:npm/forwarded@0.2.0",
-      "description": "Parse HTTP X-Forwarded-For header",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/forwarded/-/forwarded-0.2.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "6ee446d1fa41b511d24c238049eea10f6e7cb44b9b16844b6f864d03a3713151cdc3680e7301e8f70c9a6e5ccccce039cfdc40f4bd4a36393f36de8c4fd698a3"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/jshttp/forwarded#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/jshttp/forwarded.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/jshttp/forwarded/issues"
         }
       ],
       "properties": [
@@ -24704,6 +24704,72 @@
     },
     {
       "type": "library",
+      "name": "defaults",
+      "version": "1.0.4",
+      "purl": "pkg:npm/defaults@1.0.4",
+      "bom-ref": "pkg:npm/defaults@1.0.4",
+      "description": "merge single level defaults over a config object",
+      "authors": [
+        {
+          "name": "Elijah Insua"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/defaults/-/defaults-1.0.4.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "785b9a2e8cbf4716a5bf692bfa5a8c9549eb0d657ede3e299633882602c8848d39f0841f589eef5e1c84207bbe1ed0bbdfc9251802d8c4e2833b46d03f7b60f0"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/sindresorhus/node-defaults#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/sindresorhus/node-defaults.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/sindresorhus/node-defaults/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "ansi-regex",
       "version": "5.0.1",
       "purl": "pkg:npm/ansi-regex@5.0.1",
@@ -24770,16 +24836,11 @@
     },
     {
       "type": "library",
-      "name": "defaults",
-      "version": "1.0.4",
-      "purl": "pkg:npm/defaults@1.0.4",
-      "bom-ref": "pkg:npm/defaults@1.0.4",
-      "description": "merge single level defaults over a config object",
-      "authors": [
-        {
-          "name": "Elijah Insua"
-        }
-      ],
+      "name": "c12",
+      "version": "3.1.0",
+      "purl": "pkg:npm/c12@3.1.0",
+      "bom-ref": "pkg:npm/c12@3.1.0",
+      "description": "Smart Config Loader",
       "licenses": [
         {
           "license": {
@@ -24790,25 +24851,91 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/defaults/-/defaults-1.0.4.tgz",
+          "url": "https://registry.npmjs.org/c12/-/c12-3.1.0.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "785b9a2e8cbf4716a5bf692bfa5a8c9549eb0d657ede3e299633882602c8848d39f0841f589eef5e1c84207bbe1ed0bbdfc9251802d8c4e2833b46d03f7b60f0"
+              "content": "b96a12f0e53530422c3aff29ff96bcd9cdc7df52ec595479aa2c9755f04d3b37df7e3516b4f9e101be01608dae1b61df1a66661630adba2e573566a9b3e885bb"
             }
           ]
         },
         {
           "type": "website",
-          "url": "https://github.com/sindresorhus/node-defaults#readme"
+          "url": "https://github.com/unjs/c12#readme"
         },
         {
           "type": "vcs",
-          "url": "git://github.com/sindresorhus/node-defaults.git"
+          "url": "git+https://github.com/unjs/c12.git"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/sindresorhus/node-defaults/issues"
+          "url": "https://github.com/unjs/c12/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "deepmerge-ts",
+      "version": "8.0.2",
+      "purl": "pkg:npm/deepmerge-ts@8.0.2",
+      "bom-ref": "pkg:npm/deepmerge-ts@8.0.2",
+      "description": "Deeply merge 2 or more objects respecting type information.",
+      "authors": [
+        {
+          "name": "Rebecca Stevens"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-8.0.2.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "baa6efa8b50cadcea9d0c3be58146d4f1639e619b287de164702396bef8f65ee785fe6df561e7d15237bb96081096d420958f38e7af0cdf23cce2744da86cc33"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/RebeccaStevens/deepmerge-ts#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/RebeccaStevens/deepmerge-ts.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/RebeccaStevens/deepmerge-ts/issues"
         }
       ],
       "properties": [
@@ -24876,6 +25003,67 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/prisma/prisma/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "effect",
+      "version": "3.22.5",
+      "purl": "pkg:npm/effect@3.22.5",
+      "bom-ref": "pkg:npm/effect@3.22.5",
+      "description": "The missing standard library for TypeScript, for writing production-grade software.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/effect/-/effect-3.22.5.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "01d214e25948d7d073849e31501662c7b912f288984a50ac27ad63dd4337532270f5e703aecaebc1e0c59bf2aed671db25630ba329cafb531ee22b776649a3a7"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://effect.website"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/Effect-TS/effect.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Effect-TS/effect/issues"
         }
       ],
       "properties": [
@@ -25076,194 +25264,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/prisma/prisma/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "c12",
-      "version": "3.1.0",
-      "purl": "pkg:npm/c12@3.1.0",
-      "bom-ref": "pkg:npm/c12@3.1.0",
-      "description": "Smart Config Loader",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/c12/-/c12-3.1.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "b96a12f0e53530422c3aff29ff96bcd9cdc7df52ec595479aa2c9755f04d3b37df7e3516b4f9e101be01608dae1b61df1a66661630adba2e573566a9b3e885bb"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/unjs/c12#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/unjs/c12.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/unjs/c12/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "deepmerge-ts",
-      "version": "8.0.2",
-      "purl": "pkg:npm/deepmerge-ts@8.0.2",
-      "bom-ref": "pkg:npm/deepmerge-ts@8.0.2",
-      "description": "Deeply merge 2 or more objects respecting type information.",
-      "authors": [
-        {
-          "name": "Rebecca Stevens"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/deepmerge-ts/-/deepmerge-ts-8.0.2.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "baa6efa8b50cadcea9d0c3be58146d4f1639e619b287de164702396bef8f65ee785fe6df561e7d15237bb96081096d420958f38e7af0cdf23cce2744da86cc33"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/RebeccaStevens/deepmerge-ts#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/RebeccaStevens/deepmerge-ts.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/RebeccaStevens/deepmerge-ts/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "effect",
-      "version": "3.22.5",
-      "purl": "pkg:npm/effect@3.22.5",
-      "bom-ref": "pkg:npm/effect@3.22.5",
-      "description": "The missing standard library for TypeScript, for writing production-grade software.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/effect/-/effect-3.22.5.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "01d214e25948d7d073849e31501662c7b912f288984a50ac27ad63dd4337532270f5e703aecaebc1e0c59bf2aed671db25630ba329cafb531ee22b776649a3a7"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://effect.website"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/Effect-TS/effect.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Effect-TS/effect/issues"
         }
       ],
       "properties": [
@@ -26075,72 +26075,6 @@
     },
     {
       "type": "library",
-      "name": "ret",
-      "version": "0.5.0",
-      "purl": "pkg:npm/ret@0.5.0",
-      "bom-ref": "pkg:npm/ret@0.5.0",
-      "description": "Tokenizes a string that represents a regular expression.",
-      "authors": [
-        {
-          "name": "fent"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/ret/-/ret-0.5.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "2355f1ad9490fa812b9114788d86c0c8412ed88d1abc1bef30ce4937ee84069ace1910aceb710da99def8dabeaf1f070dbeeb61b92c5e577a52b0b89a5cbdcc7"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/fent/ret.js#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/fent/ret.js.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/fent/ret.js/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "lru-cache",
       "version": "11.5.4",
       "purl": "pkg:npm/lru-cache@11.5.4",
@@ -26207,12 +26141,16 @@
     },
     {
       "type": "library",
-      "name": "hast",
-      "version": "3.0.5",
-      "purl": "pkg:npm/%40types/hast@3.0.5",
-      "bom-ref": "pkg:npm/%40types/hast@3.0.5",
-      "group": "@types",
-      "description": "TypeScript definitions for hast",
+      "name": "ret",
+      "version": "0.5.0",
+      "purl": "pkg:npm/ret@0.5.0",
+      "bom-ref": "pkg:npm/ret@0.5.0",
+      "description": "Tokenizes a string that represents a regular expression.",
+      "authors": [
+        {
+          "name": "fent"
+        }
+      ],
       "licenses": [
         {
           "license": {
@@ -26223,25 +26161,25 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@types/hast/-/hast-3.0.5.tgz",
+          "url": "https://registry.npmjs.org/ret/-/ret-0.5.0.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "ae9fdecd259a0f59b8e1d3ca2021a18ac908d779d5afba939681700dafc86248617f99f3c0ffb3210708261dd62054813b2fc7d4fcc1e348cf8cc0e4b0de05fa"
+              "content": "2355f1ad9490fa812b9114788d86c0c8412ed88d1abc1bef30ce4937ee84069ace1910aceb710da99def8dabeaf1f070dbeeb61b92c5e577a52b0b89a5cbdcc7"
             }
           ]
         },
         {
           "type": "website",
-          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/hast"
+          "url": "https://github.com/fent/ret.js#readme"
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+          "url": "git://github.com/fent/ret.js.git"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/issues"
+          "url": "https://github.com/fent/ret.js/issues"
         }
       ],
       "properties": [
@@ -26679,6 +26617,67 @@
     },
     {
       "type": "library",
+      "name": "pathe",
+      "version": "2.0.3",
+      "purl": "pkg:npm/pathe@2.0.3",
+      "bom-ref": "pkg:npm/pathe@2.0.3",
+      "description": "Universal filesystem path utils",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "5948c6700a8fd6041a72841ef8e049b0503b2dde03c97b9422367971cef970b1ef27b76d36c4ee8298712000f0b294be02b68051e3c22ab495b4f2c58ff17cf3"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/unjs/pathe#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/unjs/pathe.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/unjs/pathe/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "resolve-pkg-maps",
       "version": "1.0.0",
       "purl": "pkg:npm/resolve-pkg-maps@1.0.0",
@@ -26750,11 +26749,12 @@
     },
     {
       "type": "library",
-      "name": "pathe",
-      "version": "2.0.3",
-      "purl": "pkg:npm/pathe@2.0.3",
-      "bom-ref": "pkg:npm/pathe@2.0.3",
-      "description": "Universal filesystem path utils",
+      "name": "hast",
+      "version": "3.0.5",
+      "purl": "pkg:npm/%40types/hast@3.0.5",
+      "bom-ref": "pkg:npm/%40types/hast@3.0.5",
+      "group": "@types",
+      "description": "TypeScript definitions for hast",
       "licenses": [
         {
           "license": {
@@ -26765,25 +26765,25 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/pathe/-/pathe-2.0.3.tgz",
+          "url": "https://registry.npmjs.org/@types/hast/-/hast-3.0.5.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "5948c6700a8fd6041a72841ef8e049b0503b2dde03c97b9422367971cef970b1ef27b76d36c4ee8298712000f0b294be02b68051e3c22ab495b4f2c58ff17cf3"
+              "content": "ae9fdecd259a0f59b8e1d3ca2021a18ac908d779d5afba939681700dafc86248617f99f3c0ffb3210708261dd62054813b2fc7d4fcc1e348cf8cc0e4b0de05fa"
             }
           ]
         },
         {
           "type": "website",
-          "url": "https://github.com/unjs/pathe#readme"
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/hast"
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/unjs/pathe.git"
+          "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/unjs/pathe/issues"
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/issues"
         }
       ],
       "properties": [
@@ -27207,138 +27207,6 @@
     },
     {
       "type": "library",
-      "name": "chownr",
-      "version": "1.1.4",
-      "purl": "pkg:npm/chownr@1.1.4",
-      "bom-ref": "pkg:npm/chownr@1.1.4",
-      "description": "like `chown -R`",
-      "authors": [
-        {
-          "name": "Isaac Z. Schlueter"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "ISC"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/chownr/-/chownr-1.1.4.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "8c9d1bab36b296626d567360cd37923acf033dabe96d8804aff6f460bf3fd863b7c4912122716684a3149c42508d9ba62bb297185854cbcf4faec25695a90156"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/isaacs/chownr#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/isaacs/chownr.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/isaacs/chownr/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "tar-stream",
-      "version": "2.2.0",
-      "purl": "pkg:npm/tar-stream@2.2.0",
-      "bom-ref": "pkg:npm/tar-stream@2.2.0",
-      "description": "tar-stream is a streaming tar parser and generator and nothing else. It is streams2 and operates purely using streams which means you can easily extract/parse tarballs without ever hitting the file system.",
-      "authors": [
-        {
-          "name": "Mathias Buus"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/tar-stream/-/tar-stream-2.2.0.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "ba37aa6dc780060c0c6711099e4d870d8d83967519fbda0471bd4acd355f6078a8d1413a746ef59fad1df03d88e2a36f95e5abad7a668e9b7bbd9785d4b9cc65"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/mafintosh/tar-stream"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/mafintosh/tar-stream.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/mafintosh/tar-stream/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "decompress-response",
       "version": "6.0.0",
       "purl": "pkg:npm/decompress-response@6.0.0",
@@ -27444,6 +27312,138 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/feross/simple-concat/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "chownr",
+      "version": "1.1.4",
+      "purl": "pkg:npm/chownr@1.1.4",
+      "bom-ref": "pkg:npm/chownr@1.1.4",
+      "description": "like `chown -R`",
+      "authors": [
+        {
+          "name": "Isaac Z. Schlueter"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/chownr/-/chownr-1.1.4.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "8c9d1bab36b296626d567360cd37923acf033dabe96d8804aff6f460bf3fd863b7c4912122716684a3149c42508d9ba62bb297185854cbcf4faec25695a90156"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/isaacs/chownr#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/isaacs/chownr.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/isaacs/chownr/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tar-stream",
+      "version": "2.2.0",
+      "purl": "pkg:npm/tar-stream@2.2.0",
+      "bom-ref": "pkg:npm/tar-stream@2.2.0",
+      "description": "tar-stream is a streaming tar parser and generator and nothing else. It is streams2 and operates purely using streams which means you can easily extract/parse tarballs without ever hitting the file system.",
+      "authors": [
+        {
+          "name": "Mathias Buus"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/tar-stream/-/tar-stream-2.2.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "ba37aa6dc780060c0c6711099e4d870d8d83967519fbda0471bd4acd355f6078a8d1413a746ef59fad1df03d88e2a36f95e5abad7a668e9b7bbd9785d4b9cc65"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/mafintosh/tar-stream"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/mafintosh/tar-stream.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mafintosh/tar-stream/issues"
         }
       ],
       "properties": [
@@ -28258,72 +28258,6 @@
     },
     {
       "type": "library",
-      "name": "clone",
-      "version": "1.0.4",
-      "purl": "pkg:npm/clone@1.0.4",
-      "bom-ref": "pkg:npm/clone@1.0.4",
-      "description": "deep cloning of objects and arrays",
-      "authors": [
-        {
-          "name": "Paul Vorbach"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/clone/-/clone-1.0.4.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "2501d9d90316ea5dda1ff8fac42a904e163ff4e1f80fff65b37e1c8245018847a87114d4d38b477ca3c1b142b53ea64251033b1a20342085c94ae5c723ae0a6e"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/pvorb/node-clone#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git://github.com/pvorb/node-clone.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/pvorb/node-clone/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "chokidar",
       "version": "4.0.3",
       "purl": "pkg:npm/chokidar@4.0.3",
@@ -28363,6 +28297,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/paulmillr/chokidar/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "clone",
+      "version": "1.0.4",
+      "purl": "pkg:npm/clone@1.0.4",
+      "bom-ref": "pkg:npm/clone@1.0.4",
+      "description": "deep cloning of objects and arrays",
+      "authors": [
+        {
+          "name": "Paul Vorbach"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/clone/-/clone-1.0.4.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2501d9d90316ea5dda1ff8fac42a904e163ff4e1f80fff65b37e1c8245018847a87114d4d38b477ca3c1b142b53ea64251033b1a20342085c94ae5c723ae0a6e"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pvorb/node-clone#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/pvorb/node-clone.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pvorb/node-clone/issues"
         }
       ],
       "properties": [
@@ -29538,72 +29538,6 @@
     },
     {
       "type": "library",
-      "name": "has-property-descriptors",
-      "version": "1.0.2",
-      "purl": "pkg:npm/has-property-descriptors@1.0.2",
-      "bom-ref": "pkg:npm/has-property-descriptors@1.0.2",
-      "description": "Does the environment have full property descriptor support? Handles IE 8's broken defineProperty/gOPD.",
-      "authors": [
-        {
-          "name": "Jordan Harband"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "e7924d2ae216fafab829ed418ce4e333661cb5022f093ec61731f099f64f1a8e709eb82489dd1842d9c095e152aae9999b86b3de7d814be7ab6f2e62a49760ae"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/inspect-js/has-property-descriptors#readme"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/inspect-js/has-property-descriptors.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/inspect-js/has-property-descriptors/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "color-name",
       "version": "1.1.4",
       "purl": "pkg:npm/color-name@1.1.4",
@@ -29670,6 +29604,72 @@
     },
     {
       "type": "library",
+      "name": "has-property-descriptors",
+      "version": "1.0.2",
+      "purl": "pkg:npm/has-property-descriptors@1.0.2",
+      "bom-ref": "pkg:npm/has-property-descriptors@1.0.2",
+      "description": "Does the environment have full property descriptor support? Handles IE 8's broken defineProperty/gOPD.",
+      "authors": [
+        {
+          "name": "Jordan Harband"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/has-property-descriptors/-/has-property-descriptors-1.0.2.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e7924d2ae216fafab829ed418ce4e333661cb5022f093ec61731f099f64f1a8e709eb82489dd1842d9c095e152aae9999b86b3de7d814be7ab6f2e62a49760ae"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/inspect-js/has-property-descriptors#readme"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/inspect-js/has-property-descriptors.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/inspect-js/has-property-descriptors/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "to-regex-range",
       "version": "5.0.1",
       "purl": "pkg:npm/to-regex-range@5.0.1",
@@ -29709,68 +29709,6 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/micromatch/to-regex-range/issues"
-        }
-      ],
-      "properties": [
-        {
-          "name": "sbom:repository",
-          "value": "rg-dez-backend"
-        },
-        {
-          "name": "sbom:ecosystem",
-          "value": "npm"
-        },
-        {
-          "name": "sbom:relationship",
-          "value": "transitive runtime dependency"
-        },
-        {
-          "name": "sbom:metadata-source",
-          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
-        },
-        {
-          "name": "sbom:notes",
-          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "unist",
-      "version": "3.0.3",
-      "purl": "pkg:npm/%40types/unist@3.0.3",
-      "bom-ref": "pkg:npm/%40types/unist@3.0.3",
-      "group": "@types",
-      "description": "TypeScript definitions for unist",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "928fe0205251bf5efb5e066c65c0709ea24de71fc689e9fca8d3a7d03e5b414ff303355ff59b7706571488baa157dcb801193419b4f7b675223cd8274d7cdcfd"
-            }
-          ]
-        },
-        {
-          "type": "website",
-          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/unist"
-        },
-        {
-          "type": "vcs",
-          "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/issues"
         }
       ],
       "properties": [
@@ -29994,16 +29932,12 @@
     },
     {
       "type": "library",
-      "name": "fs-constants",
-      "version": "1.0.0",
-      "purl": "pkg:npm/fs-constants@1.0.0",
-      "bom-ref": "pkg:npm/fs-constants@1.0.0",
-      "description": "Require constants across node and the browser",
-      "authors": [
-        {
-          "name": "Mathias Buus"
-        }
-      ],
+      "name": "unist",
+      "version": "3.0.3",
+      "purl": "pkg:npm/%40types/unist@3.0.3",
+      "bom-ref": "pkg:npm/%40types/unist@3.0.3",
+      "group": "@types",
+      "description": "TypeScript definitions for unist",
       "licenses": [
         {
           "license": {
@@ -30014,25 +29948,25 @@
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/fs-constants/-/fs-constants-1.0.0.tgz",
+          "url": "https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cba380c284887fb1728cc22ff78bbe6f9add85e6448f347adc64f26499b9aa1e018bed988302c2708fdf3c56642f93d28b13ade9934a9bec3e1dfa7f05c8b0a3"
+              "content": "928fe0205251bf5efb5e066c65c0709ea24de71fc689e9fca8d3a7d03e5b414ff303355ff59b7706571488baa157dcb801193419b4f7b675223cd8274d7cdcfd"
             }
           ]
         },
         {
           "type": "website",
-          "url": "https://github.com/mafintosh/fs-constants"
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/unist"
         },
         {
           "type": "vcs",
-          "url": "git+https://github.com/mafintosh/fs-constants.git"
+          "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git"
         },
         {
           "type": "issue-tracker",
-          "url": "https://github.com/mafintosh/fs-constants/issues"
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/issues"
         }
       ],
       "properties": [
@@ -30099,6 +30033,72 @@
         {
           "type": "issue-tracker",
           "url": "https://github.com/sindresorhus/mimic-response/issues"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sbom:repository",
+          "value": "rg-dez-backend"
+        },
+        {
+          "name": "sbom:ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "sbom:relationship",
+          "value": "transitive runtime dependency"
+        },
+        {
+          "name": "sbom:metadata-source",
+          "value": "pnpm-lock.yaml (workspace root) and installed package metadata"
+        },
+        {
+          "name": "sbom:notes",
+          "value": "Generated from pnpm's resolved dependency graph and local package metadata."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fs-constants",
+      "version": "1.0.0",
+      "purl": "pkg:npm/fs-constants@1.0.0",
+      "bom-ref": "pkg:npm/fs-constants@1.0.0",
+      "description": "Require constants across node and the browser",
+      "authors": [
+        {
+          "name": "Mathias Buus"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fs-constants/-/fs-constants-1.0.0.tgz",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cba380c284887fb1728cc22ff78bbe6f9add85e6448f347adc64f26499b9aa1e018bed988302c2708fdf3c56642f93d28b13ade9934a9bec3e1dfa7f05c8b0a3"
+            }
+          ]
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/mafintosh/fs-constants"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/mafintosh/fs-constants.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mafintosh/fs-constants/issues"
         }
       ],
       "properties": [
@@ -31428,7 +31428,7 @@
   ],
   "dependencies": [
     {
-      "ref": "regensburg:backend:build-46661275955-1",
+      "ref": "regensburg:backend:build-48066716035-1",
       "dependsOn": [
         "alpine:3.24",
         "component:alpine:ca-certificates-bundle@not-pinned",
@@ -31615,14 +31615,14 @@
       ]
     },
     {
+      "ref": "pkg:npm/dotenv@17.4.2",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/chokidar@5.0.0",
       "dependsOn": [
         "pkg:npm/readdirp@5.0.0"
       ]
-    },
-    {
-      "ref": "pkg:npm/dotenv@17.4.2",
-      "dependsOn": []
     },
     {
       "ref": "pkg:npm/esbuild@0.28.2",
@@ -31755,14 +31755,6 @@
       ]
     },
     {
-      "ref": "pkg:npm/typedoc@0.28.20",
-      "dependsOn": [
-        "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
-        "pkg:npm/lunr@2.3.9",
-        "pkg:npm/markdown-it@14.3.3"
-      ]
-    },
-    {
       "ref": "pkg:npm/tsdown@0.21.0",
       "dependsOn": [
         "pkg:npm/ansis@4.2.0",
@@ -31780,6 +31772,14 @@
         "pkg:npm/tree-kill@1.2.2",
         "pkg:npm/unconfig-core@7.5.0",
         "pkg:npm/unrun@0.2.30"
+      ]
+    },
+    {
+      "ref": "pkg:npm/typedoc@0.28.20",
+      "dependsOn": [
+        "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
+        "pkg:npm/lunr@2.3.9",
+        "pkg:npm/markdown-it@14.3.3"
       ]
     },
     {
@@ -32350,11 +32350,11 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40publint/pack@0.1.4",
+      "ref": "pkg:npm/picocolors@1.1.1",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/picocolors@1.1.1",
+      "ref": "pkg:npm/%40publint/pack@0.1.4",
       "dependsOn": []
     },
     {
@@ -32372,15 +32372,15 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/json5@2.2.3",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/glob@14.0.7",
       "dependsOn": [
         "pkg:npm/minipass@7.1.3",
         "pkg:npm/path-scurry@3.0.3"
       ]
-    },
-    {
-      "ref": "pkg:npm/json5@2.2.3",
-      "dependsOn": []
     },
     {
       "ref": "pkg:npm/normalize-path@3.0.0",
@@ -32389,31 +32389,6 @@
     {
       "ref": "pkg:npm/tslib@2.8.1",
       "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
-      "dependsOn": [
-        "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
-        "pkg:npm/%40shikijs/langs@3.23.0",
-        "pkg:npm/%40shikijs/themes@3.23.0",
-        "pkg:npm/%40shikijs/types@3.23.0",
-        "pkg:npm/%40shikijs/vscode-textmate@10.1.0"
-      ]
-    },
-    {
-      "ref": "pkg:npm/lunr@2.3.9",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/markdown-it@14.3.3",
-      "dependsOn": [
-        "pkg:npm/argparse@2.0.1",
-        "pkg:npm/entities@4.5.0",
-        "pkg:npm/linkify-it@5.0.2",
-        "pkg:npm/mdurl@2.0.0",
-        "pkg:npm/punycode.js@2.3.1",
-        "pkg:npm/uc.micro@2.1.0"
-      ]
     },
     {
       "ref": "pkg:npm/ansis@4.2.0",
@@ -32492,6 +32467,31 @@
     {
       "ref": "pkg:npm/unrun@0.2.30",
       "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/lunr@2.3.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40gerrit0/mini-shiki@3.23.0",
+      "dependsOn": [
+        "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
+        "pkg:npm/%40shikijs/langs@3.23.0",
+        "pkg:npm/%40shikijs/themes@3.23.0",
+        "pkg:npm/%40shikijs/types@3.23.0",
+        "pkg:npm/%40shikijs/vscode-textmate@10.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/markdown-it@14.3.3",
+      "dependsOn": [
+        "pkg:npm/argparse@2.0.1",
+        "pkg:npm/entities@4.5.0",
+        "pkg:npm/linkify-it@5.0.2",
+        "pkg:npm/mdurl@2.0.0",
+        "pkg:npm/punycode.js@2.3.1",
+        "pkg:npm/uc.micro@2.1.0"
+      ]
     },
     {
       "ref": "pkg:npm/json-schema-traverse@1.0.0",
@@ -32767,6 +32767,10 @@
       ]
     },
     {
+      "ref": "pkg:npm/range-parser@1.2.1",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/qs@6.16.1",
       "dependsOn": [
         "pkg:npm/es-define-property@1.0.1",
@@ -32779,10 +32783,6 @@
         "pkg:npm/is-promise@4.0.0",
         "pkg:npm/path-to-regexp@8.4.2"
       ]
-    },
-    {
-      "ref": "pkg:npm/range-parser@1.2.1",
-      "dependsOn": []
     },
     {
       "ref": "pkg:npm/send@1.2.1",
@@ -32905,20 +32905,20 @@
       ]
     },
     {
+      "ref": "pkg:npm/%40prisma/config@6.19.3",
+      "dependsOn": [
+        "pkg:npm/c12@3.1.0",
+        "pkg:npm/deepmerge-ts@8.0.2",
+        "pkg:npm/effect@3.22.5"
+      ]
+    },
+    {
       "ref": "pkg:npm/%40prisma/engines@6.19.3",
       "dependsOn": [
         "pkg:npm/%40prisma/debug@6.19.3",
         "pkg:npm/%40prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
         "pkg:npm/%40prisma/fetch-engine@6.19.3",
         "pkg:npm/%40prisma/get-platform@6.19.3"
-      ]
-    },
-    {
-      "ref": "pkg:npm/%40prisma/config@6.19.3",
-      "dependsOn": [
-        "pkg:npm/c12@3.1.0",
-        "pkg:npm/deepmerge-ts@8.0.2",
-        "pkg:npm/effect@3.22.5"
       ]
     },
     {
@@ -32942,11 +32942,11 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/jsonify@0.0.1",
+      "ref": "pkg:npm/object-keys@1.1.1",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/object-keys@1.1.1",
+      "ref": "pkg:npm/jsonify@0.0.1",
       "dependsOn": []
     },
     {
@@ -33092,11 +33092,11 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/set-cookie-parser@2.7.2",
+      "ref": "pkg:npm/process-warning@4.0.1",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/process-warning@4.0.1",
+      "ref": "pkg:npm/set-cookie-parser@2.7.2",
       "dependsOn": []
     },
     {
@@ -33120,56 +33120,10 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
-      "dependsOn": []
-    },
-    {
       "ref": "pkg:npm/path-scurry@3.0.3",
       "dependsOn": [
         "pkg:npm/lru-cache@11.5.4"
       ]
-    },
-    {
-      "ref": "pkg:npm/%40shikijs/langs@3.23.0",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/%40shikijs/themes@3.23.0",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/%40shikijs/types@3.23.0",
-      "dependsOn": [
-        "pkg:npm/%40types/hast@3.0.5"
-      ]
-    },
-    {
-      "ref": "pkg:npm/%40shikijs/vscode-textmate@10.1.0",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/argparse@2.0.1",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/entities@4.5.0",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/linkify-it@5.0.2",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/mdurl@2.0.0",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/punycode.js@2.3.1",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/uc.micro@2.1.0",
-      "dependsOn": []
     },
     {
       "ref": "pkg:npm/%40oxc-project/types@0.115.0",
@@ -33222,14 +33176,14 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/fdir@6.5.0",
-      "dependsOn": []
-    },
-    {
       "ref": "pkg:npm/get-tsconfig@4.14.3",
       "dependsOn": [
         "pkg:npm/resolve-pkg-maps@1.0.0"
       ]
+    },
+    {
+      "ref": "pkg:npm/fdir@6.5.0",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/%40quansync/fs@1.0.0",
@@ -33237,6 +33191,52 @@
     },
     {
       "ref": "pkg:npm/quansync@1.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40shikijs/engine-oniguruma@3.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40shikijs/langs@3.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40shikijs/themes@3.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40shikijs/types@3.23.0",
+      "dependsOn": [
+        "pkg:npm/%40types/hast@3.0.5"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40shikijs/vscode-textmate@10.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/argparse@2.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/entities@4.5.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/linkify-it@5.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/mdurl@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/uc.micro@2.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/punycode.js@2.3.1",
       "dependsOn": []
     },
     {
@@ -33248,19 +33248,19 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40lukeed/ms@2.0.2",
-      "dependsOn": []
-    },
-    {
       "ref": "pkg:npm/module-details-from-path@1.0.4",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/mime@3.0.0",
+      "ref": "pkg:npm/%40lukeed/ms@2.0.2",
       "dependsOn": []
     },
     {
       "ref": "pkg:npm/fast-decode-uri-component@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/mime@3.0.0",
       "dependsOn": []
     },
     {
@@ -33321,17 +33321,17 @@
       ]
     },
     {
-      "ref": "pkg:npm/tar-fs@2.1.4",
-      "dependsOn": [
-        "pkg:npm/chownr@1.1.4",
-        "pkg:npm/tar-stream@2.2.0"
-      ]
-    },
-    {
       "ref": "pkg:npm/simple-get@4.0.1",
       "dependsOn": [
         "pkg:npm/decompress-response@6.0.0",
         "pkg:npm/simple-concat@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/tar-fs@2.1.4",
+      "dependsOn": [
+        "pkg:npm/chownr@1.1.4",
+        "pkg:npm/tar-stream@2.2.0"
       ]
     },
     {
@@ -33359,11 +33359,11 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/negotiator@1.0.0",
+      "ref": "pkg:npm/bytes@3.1.2",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/bytes@3.1.2",
+      "ref": "pkg:npm/negotiator@1.0.0",
       "dependsOn": []
     },
     {
@@ -33401,11 +33401,11 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/ipaddr.js@1.9.1",
+      "ref": "pkg:npm/forwarded@0.2.0",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/forwarded@0.2.0",
+      "ref": "pkg:npm/ipaddr.js@1.9.1",
       "dependsOn": []
     },
     {
@@ -33492,29 +33492,13 @@
       ]
     },
     {
-      "ref": "pkg:npm/ansi-regex@5.0.1",
-      "dependsOn": []
-    },
-    {
       "ref": "pkg:npm/defaults@1.0.4",
       "dependsOn": [
         "pkg:npm/clone@1.0.4"
       ]
     },
     {
-      "ref": "pkg:npm/%40prisma/debug@6.19.3",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/%40prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/%40prisma/fetch-engine@6.19.3",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/%40prisma/get-platform@6.19.3",
+      "ref": "pkg:npm/ansi-regex@5.0.1",
       "dependsOn": []
     },
     {
@@ -33536,11 +33520,27 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/%40prisma/debug@6.19.3",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/effect@3.22.5",
       "dependsOn": [
         "pkg:npm/%40standard-schema/spec@1.0.0",
         "pkg:npm/fast-check@3.23.2"
       ]
+    },
+    {
+      "ref": "pkg:npm/%40prisma/engines-version@7.1.1-3.c2990dca591cba766e3b7ef5d9e8a84796e47ab7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40prisma/fetch-engine@6.19.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/%40prisma/get-platform@6.19.3",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/call-bind-apply-helpers@1.0.2",
@@ -33609,18 +33609,12 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/ret@0.5.0",
-      "dependsOn": []
-    },
-    {
       "ref": "pkg:npm/lru-cache@11.5.4",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/%40types/hast@3.0.5",
-      "dependsOn": [
-        "pkg:npm/%40types/unist@3.0.3"
-      ]
+      "ref": "pkg:npm/ret@0.5.0",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/%40jridgewell/gen-mapping@0.3.13",
@@ -33651,12 +33645,18 @@
       "dependsOn": []
     },
     {
+      "ref": "pkg:npm/pathe@2.0.3",
+      "dependsOn": []
+    },
+    {
       "ref": "pkg:npm/resolve-pkg-maps@1.0.0",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/pathe@2.0.3",
-      "dependsOn": []
+      "ref": "pkg:npm/%40types/hast@3.0.5",
+      "dependsOn": [
+        "pkg:npm/%40types/unist@3.0.3"
+      ]
     },
     {
       "ref": "pkg:npm/vscode-jsonrpc@8.2.0",
@@ -33683,16 +33683,6 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/chownr@1.1.4",
-      "dependsOn": []
-    },
-    {
-      "ref": "pkg:npm/tar-stream@2.2.0",
-      "dependsOn": [
-        "pkg:npm/fs-constants@1.0.0"
-      ]
-    },
-    {
       "ref": "pkg:npm/decompress-response@6.0.0",
       "dependsOn": [
         "pkg:npm/mimic-response@3.1.0"
@@ -33701,6 +33691,16 @@
     {
       "ref": "pkg:npm/simple-concat@1.0.1",
       "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/chownr@1.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/tar-stream@2.2.0",
+      "dependsOn": [
+        "pkg:npm/fs-constants@1.0.0"
+      ]
     },
     {
       "ref": "pkg:npm/unpipe@1.0.0",
@@ -33753,14 +33753,14 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/clone@1.0.4",
-      "dependsOn": []
-    },
-    {
       "ref": "pkg:npm/chokidar@4.0.3",
       "dependsOn": [
         "pkg:npm/readdirp@4.1.2"
       ]
+    },
+    {
+      "ref": "pkg:npm/clone@1.0.4",
+      "dependsOn": []
     },
     {
       "ref": "pkg:npm/confbox@0.2.4",
@@ -33844,11 +33844,11 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/has-property-descriptors@1.0.2",
+      "ref": "pkg:npm/color-name@1.1.4",
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/color-name@1.1.4",
+      "ref": "pkg:npm/has-property-descriptors@1.0.2",
       "dependsOn": []
     },
     {
@@ -33856,10 +33856,6 @@
       "dependsOn": [
         "pkg:npm/is-number@7.0.0"
       ]
-    },
-    {
-      "ref": "pkg:npm/%40types/unist@3.0.3",
-      "dependsOn": []
     },
     {
       "ref": "pkg:npm/%40nodelib/fs.scandir@2.1.5",
@@ -33876,11 +33872,15 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/fs-constants@1.0.0",
+      "ref": "pkg:npm/%40types/unist@3.0.3",
       "dependsOn": []
     },
     {
       "ref": "pkg:npm/mimic-response@3.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/fs-constants@1.0.0",
       "dependsOn": []
     },
     {
